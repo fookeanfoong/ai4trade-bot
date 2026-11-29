@@ -1,210 +1,216 @@
 {
-  "fetched_at": "2026-11-29T13:05:29+00:00",
+  "fetched_at": "2026-11-29T21:37:46+00:00",
   "high_impact_events": [
-    "非农就业",
+    "联储/FOMC",
     "欧央行",
-    "英央行",
+    "非农就业",
     "澳联储",
     "美国CPI"
   ],
   "blackout_recommended": true,
   "items": [
     {
-      "title": "Gold Outlook: Dollar fatigue opens the door to a squeeze - StoneX",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNel84SVV6QVBhMmhOVGNoakRndGR0NGZ5SjhUWF9yQnU5UEtCMFEtZHFDUDkyRUY4UTNMczItdEl4YTE1TWhBb0gyLXo0WU90Q0JxMW9qTndFX3BySktKLWtUN0loX3c0a2ZTR3djek5LV3doTGNvRlJVOVJUUDhQS25jcVh3d0ZESUd0bWRzWGNMcFdZRy1rWVNqblRlRk1ic3ZWQ2Fn?oc=5",
-      "age_h": 5.2,
-      "when": "2026-11-29T07:56:05+00:00"
+      "title": "US Dollar Technical Outlook: DXY Hits 2026 High—Major Trend Resistance Puts Rally to the Test - StoneX",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRGVYWmExNnltN2M5bW9OVXM0cXl4RFAxVWlkYVFfZGFsQTZ4ckx1MEd3SDFvUnFTVERxMjU5MlluVlREQ0xSaFd3eGp2b24tQ1BSVGtzNkQyYkl0cTMzcHZFaWF3MGFKY05mdjgtYVp5cV9VZWVGS3F6ZjRqd1BEUTdXNlFEamZRQmozeXdQdWEta19FQWRneGo4S182XzNrN0taSTlDcEk1YzZqRExNY3RJUzJkTXY0QW9KQ1JXUWE1d3R5UGlKaHJ3ZFZEbWYxR1lFcEVGSQ?oc=5",
+      "age_h": 3.3,
+      "when": "2026-11-29T18:21:37+00:00"
+    },
+    {
+      "title": "Gold (XAUUSD) Price Forecast: Rebound Faces $3,689.87 Test as Dollar Holds Firm - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5",
+      "age_h": 1.2,
+      "when": "2026-11-29T20:25:39+00:00"
     },
     {
       "title": "How FX Majors Stack Up Against US Dollar Weakness in December - StoneX",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDJsMjF0MFE5YUlocGE2WU5jMjlrMzhDXzl1QzVEZkY3VG1XYzFxTDRhMVc1aVV4akJXdU1iMV9iZWVEMUl0VUI5RXp3OGg3SkV2ckxRd3VERl85WXozdTRzdmZjTVJRRzFqU1d1bTBGdkxOelpsNEdmSWoyVTVoSzFlV3hpSmQ2bDNzdEVmcXVYNWIxajQ0Q2VhVGpQWHVQOHNVSmpkYXQ3ZmNnWEt2T1JQblRMUEp4OFdPYw?oc=5",
-      "age_h": 13.2,
+      "age_h": 21.7,
       "when": "2026-11-28T23:53:00+00:00"
-    },
-    {
-      "title": "EUR/USD outlook: euro back above 1.1000 as dollar rally loses steam - FOREX.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOajZNVUMxNl9KRUJpQVRvMVBveDRUUmhYRW5iaHBNbWdZSTJEQlFZN3B0YkxGN0NRT1JacTc5MTY5ZG1jYUhYRHl1NFR5ZUhaNHg4WktRb19hcGktYjM2WnNxNko1NmpwZG5fOE8zcE40MEppSDhpWmtVMVNaSEIwd1F3dENHZU9EQnJEczNfemxvRjNCMFBUT1pxNll5bnJEVVg5aUJ4RHdPZUhtSUhSNFFtOA?oc=5",
-      "age_h": 8.9,
-      "when": "2026-11-29T04:10:29+00:00"
     },
     {
       "title": "Gold Outlook: Can XAU/USD Sustain Its Recent Rebound? - FOREX.com",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM3dlMmljb0Q0dVEwQWpDVzlzalN4MlZOeG42dUMwRmpqZWx0UkhEcDRNcTFJVWlBejZEOU1iNGtZeE9mXzVhQVRXSUotSjZFV1FfcFkyNTY3WU9CMUI3WHdnYjJkazJDelhnTWNCelR3bTdvd19TWExKQmlDdUdLVXdranZRSm5hWXpLTUVJbU42S2dIZG9RYTFCbw?oc=5",
-      "age_h": 6.9,
+      "age_h": 15.4,
       "when": "2026-11-29T06:13:15+00:00"
     },
     {
-      "title": "USD/JPY, USD/CAD Outlook: Fed hawks put dollar bulls on alert - StoneX",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTEZMVEp4NHR6alg1TnZ0LUMxaGgxUnlvVkhBY2dSb3Rlc0hoYzIzbUJidzVsbzlQeUxSOG9ZZ2NJR05qeWVnWElkZGZON0xmOTluaFpSeVZFSWd4UXk0TmF5VHhSek9fNkpRbWJBTnFTY0pjNHlVWXpwQ1NlU05XOTIyaVluUmZ6aEMtWnZpbnpFemFsSDBRTV8tMUdHUWZpZzVIRTFoU1ZWMlE?oc=5",
-      "age_h": 8.1,
-      "when": "2026-11-29T04:56:33+00:00"
+      "title": "Dollar Holds Firm: Can the Stock Market Rebound Last? - DailyForex",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORnR1WTBRb3lYdl8wWFhwaXU1UzdCNHJhSmtxczRFVkFwQWUyM1ZuVnNPZ2tnUWhQRVdNeEJVRnY0LWRfVVZORzY1ZjJ3aWVDZDVBUFJ3Z2pnQVdsT2M2N3JLbi1PR2dnMzdYQ1hOMXp5SWNwY1pjRDFjS2hCUUY3U2VCb2d6dXMwcEh2V2pTZDhhOU81eTdadkl6dDhuUWFOUjBWUjd0c09uZktCaFE?oc=5",
+      "age_h": 8.4,
+      "when": "2026-11-29T13:11:40+00:00"
+    },
+    {
+      "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5",
+      "age_h": 7.5,
+      "when": "2026-11-29T14:05:27+00:00"
+    },
+    {
+      "title": "Week Ahead for FX, Bonds : Key Labor Data in Focus Ahead of Fed's December Rate Decision - marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWWpZbUk5N01IWW1ZdFJGRGZ5WnpFaFk3VWpicjA0eWRLakh2SHd5czJTR19MWFFua1ZOMlRLUGp3VjV0ekJTSlI4WWZld2pRdTZ6R3JZd3FCN3pzSjduNXdYMkpTU3Rzd052SnZlNnhmT1FQNHQ1YS1NQ25tcUxXaGlBTUR4ajRhUFRKY3BPSHFWOVhVRWNIUVBQZDRuV0J4aVl2dDZ2QVZ4YXRXSTcwTHZqX1lFZnA1NFdTUnU5QzBQQ2ZBdXJXMXNaSXFZbUUwdWZuUA?oc=5",
+      "age_h": 0.4,
+      "when": "2026-11-29T21:15:18+00:00"
+    },
+    {
+      "title": "Jordi Visser Expects a \"V Bottom\" for Stocks, Not a Long Slump - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeFZWMVNMZnhhRGpHRGtJd0RYanhyZTlWQ3YwZFhqVlg2dlh0Tm1PUEZZNzhKNWdjNHNKb21ZUXNMNkR6cTFvY2lWQkotYy1FQnBwbDZvaVNUS3dQOWpwbXRTQ3dSRDE5WkNsekM0V0pvQUV2UXFfTjdQMkNQZTVnVmVHUEJFcC1WZ2pGU1dRNTNMODE2eExNenl4dHQ4YnFQUEpxZGNhd21obU45MVBrcmlfa2FDdUx0MzFvRGJlUG1MWldmeEduTkUyZG9vT1NlWVNNTQ?oc=5",
+      "age_h": 4.3,
+      "when": "2026-11-29T17:17:00+00:00"
     },
     {
       "title": "Gold Breaks Down but is This a Sign of What’s to Come? - FOREX.com",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXBFZWtzeWZZWEY1ZmxWVUh1X3F6b1Jfa2tmdnRZVktNU1dOVVYySVBpSDktQXYxR0xzYjZubUY5dTRNUjdPOHFZcktPdUlucWtsdlpqM0E0c19GUUxyc2NqQmRmTzBqUGFfdk8xODVzWmlQNEFadVJwM18wNUNjT0lwN3dROUt4dV9LYXp0dkVTRVN2bk9OVG4yaFRqekZXWFE?oc=5",
-      "age_h": 13.9,
+      "age_h": 22.4,
       "when": "2026-11-28T23:12:37+00:00"
     },
     {
-      "title": "Why your paycheck buys less and how official policy is to blame | lovemoney.com - lovemoney.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbGtKbHFpQWhMdElLUzl4cXJ2YzZQSGtnLWk2NXZDVWZUSE9CcTh2SC1ya0JsUzJDYVE5U2M2SEwyQWlJS1kxaS1WMXhRd3VqQnhqNUtuaEdEOGlYR05MWkprOGQ2SWhDbjhGdGlRYmtaTTBpZnRhMjFKd1daTE9KZl9wY2t0MUhxOUNIN0VaZ25XUWhFVUQ3ZzlyYU5zSF8xVEV2S0Z0YzBhdjVQV3Nz0gGvAUFVX3lxTFBsa0pscWlBaEx0SUtTOXhxcnZjNlBIa2ctaTY1dkNVZlRIT0JxOHZILXJrQmxTMkNhUTlTYzZITDJBaUlLWTFpLVYxeFF3dWpCeGo1S25oR0Q4aVhHTkxaSms4ZDZJaENuOEZ0aVFia1pNMGlmdGEyMUp3V1pMT0pmX3Bja3QxSHE5Q0g3RVpnbldRaEVVRDdnOXJhTnNIXzFURXZLRnRjMGF2NVBXc3M?oc=5",
-      "age_h": 13.6,
-      "when": "2026-11-28T23:30:07+00:00"
+      "title": "Fed Rate Uncertainty Pressures S&P 500 and Nasdaq - bsinews.id",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEMldUTDB3MGFxdzdqanFUbGxfdTJoY0FMWm92d1VreFJ1c2V5WFpCVTZ6Zno2dTMwRXpXVUhpRkg3SkJXQmpobnMxUWhlU3ZGOEVUWTRvQ0VhMGQtdkRnRUZJcGhMQQ?oc=5",
+      "age_h": 3.8,
+      "when": "2026-11-29T17:47:00+00:00"
     },
     {
-      "title": "Wall Street Review: Stocks Rebound in Holiday Week as AI Trade Revives - NTD News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVd2WWpqbk5HQ2JkeE9pX3FtTW9hNDhFT1pwYU9KWThsUnhiZ29MZm5rbEhzcGV5QVJmY2VwUE1DM1RHZUszeUM2UXlSS05OTks3RmZSVzhNTXlTR2duQ2J6MWlWRVhkaVpobzJPUDFRWTY0RnYzUm9FY2RlWU1oZ25pSUZ1aEwxd1RoWFBwbnNCZXk4SE9qNko5aU1lUDFfRG9ybA?oc=5",
-      "age_h": 21.3,
-      "when": "2026-11-28T15:50:28+00:00"
+      "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’ - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2g3T2NNRnFfQ3pTa3ZBaldiSjZlOElVeV9ubUJpQWQ4ZXhRRzJ1VWtDZVpXUnhMajVQXzRTemdoVml3WUVoQm9NNzlwd1A3N3BjVm44VExaYWhLelQyTkppcmNxNnRIRElVYnhOUThpcl9uZ3FTQUNIQU1WMk1iLV9YZU5RZ2M0dkhiOFotUk5MRGFxRWg4dzk2MFVJX25sa3RjZVVYeElVR1l4dEx2REFiU0NZZUFndUFvZGFMY29oTFNuZFpCVjFuMjNuSm92?oc=5",
+      "age_h": 22.3,
+      "when": "2026-11-28T23:22:09+00:00"
     },
     {
-      "title": "Week Ahead: Spanish Election Results; Cyber Monday; RBI Meeting; U.S. and Canada Jobs Reports; Eurozone and SK CPIs; China PMIs; NVDA Hearing; OECD Economic Outlook - www.christophe-barraud.com",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZVVRNldvWjRVMXBpa3Nwam5UWnMzUHR4eldzLUl4cDlkOVJzQUF5X0RQcFBTN1A3QWxXa3prZkNtazFDeGZkUTNfMDFjS3FMeVlDSXNFalc1cUh4NzJDTm5YTmpKbHpSLXFUdnVEZExueTJrUlBndkhnY2lTSDJfRFN4QjJiRGhQc3pPUkYzZld2eG03Vm1vSFY2WTFIU1RMSUhDdkNhcWRzakZtbVhWT0ZJYmlkUFpIdlhMLXJ1VjFxdWpfT1JmOE5qaHFCOTJQUWh1UHV5MlN6TENKVjdCbVhHVVBlb3pNclNjcEFBQUFzRy1xWnFiQUU5Qm94SVFrMU1tWV9fY3lBcDBadlYyeVUyUU5QUzFGQnlv?oc=5",
-      "age_h": 3.7,
-      "when": "2026-11-29T09:20:50+00:00"
+      "title": "European Press Weighs Nomination of Spain’s Hernandez de Cos to Lead ECB - Kyiv Post",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43bjFHT3RuYjJyTVJQWmE5cmRpNmxFS1FZRWNvYTRjUjkyc0sxRDhXTmFrMlZpMlpUekdabmZPeFlxYS0teWFRaGE1bw?oc=5",
+      "age_h": 14.6,
+      "when": "2026-11-29T07:00:57+00:00"
     },
     {
       "title": "EUR/USD Forecast: ECB Rate Outlook and Dollar Weakness - Equiti Global",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONXJLeEFYTkJLUkhDTVo0a3pkcGIxVm9QMW9oeWRrTl9lLXBWR1dBanpWUmNlTnd2WEdjem1MeFVzcnUxV2RyWXVDdkRXcjU1dUMzUFhtZ013RUNMSU5FVzYxSEluTURkei1aMWdxVFNPQ1BpZ1BiOHFickllTXdzMnFVVFJINVRGTHFTX2hUR3M3LWlHOUx0VTI4MlgzTWs?oc=5",
-      "age_h": 12.6,
+      "age_h": 21.1,
       "when": "2026-11-29T00:32:10+00:00"
     },
     {
       "title": "Interview With Kurier: ECB - Mirage News",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5RGpLMG8wWUJyRzRWY0hNRjdNc2RBdU5ZQWxsSldKdUdQMEc3UW1TeWlqSmFEYkhrMGZ0RHhoZkNpNS1LdmJnN2FKeUlmZzJDdEJGdGZTS2ZzbUxCaHJ6dzhVNzBlOHpoczRld2t3?oc=5",
-      "age_h": 13.7,
+      "age_h": 22.2,
       "when": "2026-11-28T23:24:00+00:00"
     },
     {
-      "title": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say - https://www.irishsun.com/",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2RtemVqbU02Q1RWbnNyVld0OGRkTXhHNDJWaDZuakZ6MFk1UmpkVVFuNnJ0ZjhodWMxVkdsdDdWSzh5cXpnOFZDSkJRWU9EenFiQUF3eHBIZGMtTUdDblB0emtkU0ZEaGRScS1zNEVPekRMaHRCMjFzcEJNVGdGRkRPSFFmZTdPd2RHOExqZDlsYko2ZFVBX0s0WExLckR6eDdEVXNsN2s4X3pV?oc=5",
-      "age_h": 19.0,
-      "when": "2026-11-28T18:06:00+00:00"
+      "title": "Week Ahead: Spanish Election Results; Cyber Monday; RBI Meeting; U.S. and Canada Jobs Reports; Eurozone and SK CPIs; China PMIs; NVDA Hearing; OECD Economic Outlook - www.christophe-barraud.com",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZVVRNldvWjRVMXBpa3Nwam5UWnMzUHR4eldzLUl4cDlkOVJzQUF5X0RQcFBTN1A3QWxXa3prZkNtazFDeGZkUTNfMDFjS3FMeVlDSXNFalc1cUh4NzJDTm5YTmpKbHpSLXFUdnVEZExueTJrUlBndkhnY2lTSDJfRFN4QjJiRGhQc3pPUkYzZld2eG03Vm1vSFY2WTFIU1RMSUhDdkNhcWRzakZtbVhWT0ZJYmlkUFpIdlhMLXJ1VjFxdWpfT1JmOE5qaHFCOTJQUWh1UHV5MlN6TENKVjdCbVhHVVBlb3pNclNjcEFBQUFzRy1xWnFiQUU5Qm94SVFrMU1tWV9fY3lBcDBadlYyeVUyUU5QUzFGQnlv?oc=5",
+      "age_h": 12.3,
+      "when": "2026-11-29T09:20:50+00:00"
     },
     {
-      "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’ - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2g3T2NNRnFfQ3pTa3ZBaldiSjZlOElVeV9ubUJpQWQ4ZXhRRzJ1VWtDZVpXUnhMajVQXzRTemdoVml3WUVoQm9NNzlwd1A3N3BjVm44VExaYWhLelQyTkppcmNxNnRIRElVYnhOUThpcl9uZ3FTQUNIQU1WMk1iLV9YZU5RZ2M0dkhiOFotUk5MRGFxRWg4dzk2MFVJX25sa3RjZVVYeElVR1l4dEx2REFiU0NZZUFndUFvZGFMY29oTFNuZFpCVjFuMjNuSm92?oc=5",
-      "age_h": 13.7,
-      "when": "2026-11-28T23:22:09+00:00"
+      "title": "British households hoard emergency supplies and $900 million in cash as prepping goes mainstream - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzc1amM2Rm9NNGVEbnplRnZYRmJxNF92UndqVmRmTDRDc2FLMmd0aUwtQVlPc0lsQnZVMk1hN1IxeDFybWpta1ZDYzI4Q1dWcTJ3UC1hMDRibTA5UWUtVUUxR2V6TTVEZ0pDdmNfZTlnM2FPUVNqbzlGT09wT1BhRmowS1ZSWW5sY3RPQkNUWU1nRlFqbm00VzhsTlJKTThWUFg0clhrbEVreWg1YXpjY245MA?oc=5",
+      "age_h": 4.7,
+      "when": "2026-11-29T16:55:00+00:00"
     },
     {
       "title": "December 2026 Monthly - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TamFONS1tbUQyaVhtZko2TXUxSDhlV29aSUJadVkwRmNNQ3ZmRGJyODNpOERuLUFGZjk4N0V1Vm9WZU9WcDZlTkVTUGtqV25JcHBQNzYzSUJwcDdwNmFrb2VkTWx3YkowWTNSS3lIOA?oc=5",
-      "age_h": 2.1,
+      "age_h": 10.6,
       "when": "2026-11-29T11:00:00+00:00"
-    },
-    {
-      "title": "British Pound Short-term Outlook: GBP/USD 3% Plunge Hits 12-Month Low—Key Support in Focus - StoneX",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQek5GX3VWX2JZOTFZVFlmWXB6aWgta1hfYjhQQkV0RGlOWlNTUHlMQU16aDE5ZTZwVXczMkFzWk9iRlJtM1hUVGNiSkwxaDliNDA2VzJjaHR3dWE4T1dhaExMbUdZeTU2LVZUb0xJTHJoeFZkNzNBX2Y1bUd2UnZ1SmpJbnA5V0ZkUkYzYWlWV3VSTXJFRGx1aDBrWXZ6MklTc3JxcEhZNzdvbTlWX3ljVEQ4SE9fMkxpcm9Zek11NEpkeGZvN0RYeW9GRW9GMkNvZEFBcm1R?oc=5",
-      "age_h": 11.6,
-      "when": "2026-11-29T01:32:23+00:00"
     },
     {
       "title": "Official exchange rates on selected date | Bank of Russia - Центральный Банк России",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YcldQcEpOMEd0OGVlTzFTZnlKM2lYZ1JxQ2FvLUVUMDI2WnQ0bnk2SzlEV01pb2RKNW40WVJTTzNUTTdDeFJmSDFJN3pnZE5tS3QtakRR?oc=5",
-      "age_h": 19.0,
-      "when": "2026-11-28T18:02:38+00:00"
+      "age_h": 18.9,
+      "when": "2026-11-29T02:45:53+00:00"
     },
     {
-      "title": "Odds of a Fed Rate Hike Reach 99% | 28 Nov 2026 - www.tmgm.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVDlXRUZ5ZmtKb1FZN3RlMEphTGVRUUR2bnAzeUIzTDg2SG9CYk1RR2cwM0drMmpoT1JRQk0tUHBjNjdwd1h4MjNwS0dzd1RUSC1wS09FM1VrRXU4M2ltUDJaZFIwRGlBTHJEX3hNaTVKeUlLbHFkaFJmUTk4NmpPYw?oc=5",
-      "age_h": 8.7,
-      "when": "2026-11-29T04:24:50+00:00"
+      "title": "British Pound Short-term Outlook: GBP/USD 3% Plunge Hits 12-Month Low—Key Support in Focus - StoneX",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQek5GX3VWX2JZOTFZVFlmWXB6aWgta1hfYjhQQkV0RGlOWlNTUHlMQU16aDE5ZTZwVXczMkFzWk9iRlJtM1hUVGNiSkwxaDliNDA2VzJjaHR3dWE4T1dhaExMbUdZeTU2LVZUb0xJTHJoeFZkNzNBX2Y1bUd2UnZ1SmpJbnA5V0ZkUkYzYWlWV3VSTXJFRGx1aDBrWXZ6MklTc3JxcEhZNzdvbTlWX3ljVEQ4SE9fMkxpcm9Zek11NEpkeGZvN0RYeW9GRW9GMkNvZEFBcm1R?oc=5",
+      "age_h": 20.1,
+      "when": "2026-11-29T01:32:23+00:00"
     },
     {
-      "title": "Sterling Holds Above 1.31 as BoE Hike Bets Firm and Weekly Hammer Pattern Emerges - VT Markets",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV0ZlSnNmTFVSQWYzQUdlaXBxQTJ0VG9fOXBzOE1SQ09kSlFLd2ZhcHJmS2xhMERtbjgycmVXMnB0TzJKRjM1WC1PR2dOSVFYdEJ2R2RwS0lqbEQ2cU00X0pqY1hITU45cjN3U2FYR0p2UWx3aHFwZXlxaXFEWWVweEpBbE5Fb2w2aklqUlBRVEJiXzU2RVlabEtxWVVHdEdIeldOTnM1MkJDSWtScVAyaGVrWkRrLXdNbmd5bXBRSmd3WHc0RkE?oc=5",
-      "age_h": 2.6,
-      "when": "2026-11-29T10:31:16+00:00"
+      "title": "Yellow Cake: Index selling fallout - Stockopedia",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUDZYY25QNXpuSzJOdzNUalVmYjBORnJ1R2xFTDF6dmZSQkxLcmhJcE8tbDc4b3pua1J1MkdJaDVUbWF6bGl0MXRzaXMwOUxXQ2JZaUhqdUFkRmRUTjUxOTQ5UHpLTjh3ZlhqaDRqNlFFRUwtVGp4akNRVnVkcGxXczZnYW4?oc=5",
+      "age_h": 5.1,
+      "when": "2026-11-29T16:28:57+00:00"
     },
     {
       "title": "RBA Interest Rate Forecast: Inflation Rises as Australian Growth Slows - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTlJacWUyTkFRbkh5d2djVGRPMEd1VHRfT2pNM3FvclVKZGhVbWxXY0ZlNGExOUdQaEVWV1U4UzNWM2o2UUdkWEFrSXR4aE5tRFVTYWlQT29Lcnp1blFFT3Q3ekhMdkhleTlhZjJ6M3dBV05NemxCUDFpSkZEZlc2R2h0M2NVc2psY29uQjVmM0t1WGJyMXR0bDF3UTh2a05LUkVHNGdJLVBYZE1jbi1STHQ5a2w1cF9KV2FncA?oc=5",
-      "age_h": 6.9,
-      "when": "2026-11-29T06:10:48+00:00"
+      "age_h": 8.4,
+      "when": "2026-11-29T13:14:59+00:00"
     },
     {
-      "title": "Australian Dollar Extends Slump as RBA Rate Hikes Look Dead and Buried - FOREX.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdWRFWFV5UmRNVmowVHlUbDlWNGVWNmdjazVMTUhuQjRXc0tBTWJQNmdTLUcyUHFRbVZEUTQtU2x4amxYSGZoOEpUYlVBOEhiV3ViNWJxbW9CZklNWk5sR2xTckpKNEh6MHp0Sml1S0Y4MGl6WFpzVEY4dkRnR1k0ZUo5Q3VyQ1FaekZBVVJ5eFRkUTN5VnMtd2c5RWpsdURyZm9DMkJ3cDZid0tJWGRScHF6dzNDblM1?oc=5",
-      "age_h": 17.5,
-      "when": "2026-11-28T19:36:47+00:00"
+      "title": "Is now a good chance to snag a low-rate car loan, ahead of an expected interest rate rise? - Drive",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa0xPOVN0VzlsdDUtWDNGMVpWeUFxVkNGNFpaaUZoYWRrT2ppcV94anlVWGthZUNsWEVnQXIyMkt3czZuM2l6eWJXZ3Y5aWp2cThvdXVfOG9idnk2bnZaNVR6bjBHdWd5V1Ayam95cmVTOTBUU2s2U2kwdUpyYnRmNFg4MWlFQQ?oc=5",
+      "age_h": 3.6,
+      "when": "2026-11-29T17:58:52+00:00"
     },
     {
       "title": "‘No choice’: Borrowers brace for more pain - News.com.au",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPNmxwZWMxV1dDOFl2N1BObkNpdXlsaGdoaFVSLU1TYTJ5NktwYVNva1doSTlLbWJ4b2NIV3J6ZlBoVUdkaE5TSGFtVGFTUVhPV1cxYXFpRnBGQ2pTSVhXR29OVHlYNkdCZU1xUWhHYjlOT3lPNWl1NVlCUGt4cTZGY0NMZkFZN3U2QjZiS0dMNXl1R0s3dTB4VGRzU3hwTXNWZks3czA0aGxkS2x0T1BlN0pUUnR5M1h4VUN1LVRUMHRMbmJCdlMzRnhRLV9HTUVEbzRxRmdmTnQ5cUp6WTkyVkNFWDhvRENKRWJ4OWZzQ0cwYkhNczlQZ2tGN3djNDZnOUoxUF9fR25MejJKX3hNVNIBlgJBVV95cUxQbHB2SmVZR3p5N2EwYVlYaXhfeE1Pc1FQRmhROGM2YTdraUhWaU9OdmNpMUpfVEZ3Wkg3XzF0eG8ySnFNNXgwRGFCcDU0S3VhOUhTcGQwb19aZlRua014djBIRy0wNVJfdEdIaGY2NXpObHVPOVQ1a0FIVkptSEhudEtRTXdTbVJJT3lxYl9sSFpYVUw0OThoYUVqUkxja2wwcDV0MERjYXZHN2NrLVQyYVN4NFg2Um0tWVkwUzRidWtPc0ZFeHBFVWJJQURZTUI2ZVBHclFRUEJNVWlnVERETkJDSVpuR3pnellGSUtnZUUteDBlQ3RGLVNhX3hRS2xnSkZrc0h3QnZ3Ylg3MTY0UHVmUE5iQQ?oc=5",
-      "age_h": 12.4,
+      "age_h": 20.9,
       "when": "2026-11-29T00:40:56+00:00"
     },
     {
-      "title": "Australian Dollar Rebound Seen as Short-Covering as Rabobank Eyes RBA Cuts and AUD/USD Slide - VT Markets",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0w1YWlfa1Q2NVA1em9Qd0xaQVFUQTgyc25weEpiZ0Z1LUxNZ3hlMXNYZklRb1FzREVuWW1ETDFlSGpEaUpnaHNWTWM3b29JdG9jcEpfdWxmTE04T2Z2LXRvR2piODRUZW1jV2hTSUg3XzFpV05nWmlpNHRfU1I5a2hLZXNuMk1kT2VSZUxmUDRTX1BSR1ZuTzB6WkNvXzRQVlh2R2tVOHRrRlFiNm5SVVZRLVN6bk9RTlpJc2lUaTBBM0RmQVRLcXpsY1ZsTnRXdFJQMg?oc=5",
-      "age_h": 19.6,
-      "when": "2026-11-28T17:27:57+00:00"
-    },
-    {
-      "title": "Economic gloom ‘hurt Victorian Labor’ in warning sign for Albanese - SMH.com.au",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONU1TTTVNYzdlY2hMQmdISjRwcjVOQVZ3b1ZsdGhrT3Y2NUpSWFBITFJsVkJReEpfRUFYRnBZSTNaSERBeHEzM1NtWU1ZRXpJWkxpaHgzZTNHRERwUmluc0l5Y1B5empzTjF0blRjNTNFcnRsVDB4WDVIZk5fZmZhOEp5RFA5aEItVzV1WXdjX0R3SFgwRmRHS2lzRGV1OG9TRHRFUFJJVjg5cHdxNFY1SG56RmctZWxweVZQanJ5S3lJMEU?oc=5",
-      "age_h": 7.4,
-      "when": "2026-11-29T05:38:41+00:00"
-    },
-    {
-      "title": "India October CPI inflation rises to 6.09%, food inflation accelerates to 8.94% - investingLive",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUdWUXJITGJ5T2NsT2VyaElRUDRNSnF0X2pkQ2k1czRRYXllY0hwNk5hdmZuZnBtYUtDNnExSXdCd052OFoyNlRHTG1SLXB1M2hqRk5fcWNnLUs3OWpMUGl1YXZ4VnJVOG1Xc0FicTdwVndLZDhMWnphMnlYZmVxcjRuLU5Ha2t1TVpiNmlfdDFhb1o4aHJQN01WWlQxUTdRRk5lUFN1N3ppYjdY?oc=5",
-      "age_h": 2.9,
-      "when": "2026-11-29T10:09:51+00:00"
+      "title": "NZ election stalemate unlikely to hinder the economy - Interest.co.nz",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUmtkdFUtZ1ZtUFpkeVRFYXJlS3NhVUR6ZGMxZ1BFeUhJdmUzSklXdUlCcnRONVpBTDI3bFRfZWU3ZzJvWGh6U2JHVjhrNVNoUnF6enEtYmRfbGRwdURsbmNCZkMzUW91SGdSSEY1TkJjSjl6RTR0a3RrWkxsUHVQRXNQZ2FvRS11eW1KRTdVcjNnUEo0NE9oTmpoWFlNd2xEZmRzS2xQaldMRWFsejhVYk5nM05VcExSdHc?oc=5",
+      "age_h": 2.6,
+      "when": "2026-11-29T19:00:00+00:00"
     },
     {
       "title": "USD/JPY, USD/CAD Outlook: Fed hawks put dollar bulls on alert - StoneX",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTEZMVEp4NHR6alg1TnZ0LUMxaGgxUnlvVkhBY2dSb3Rlc0hoYzIzbUJidzVsbzlQeUxSOG9ZZ2NJR05qeWVnWElkZGZON0xmOTluaFpSeVZFSWd4UXk0TmF5VHhSek9fNkpRbWJBTnFTY0pjNHlVWXpwQ1NlU05XOTIyaVluUmZ6aEMtWnZpbnpFemFsSDBRTV8tMUdHUWZpZzVIRTFoU1ZWMlE?oc=5",
-      "age_h": 8.1,
+      "age_h": 16.7,
       "when": "2026-11-29T04:56:33+00:00"
     },
     {
       "title": "Week Ahead: Spanish Election Results; Cyber Monday; RBI Meeting; U.S. and Canada Jobs Reports; Eurozone and SK CPIs; China PMIs; NVDA Hearing; OECD Economic Outlook - www.christophe-barraud.com",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZVVRNldvWjRVMXBpa3Nwam5UWnMzUHR4eldzLUl4cDlkOVJzQUF5X0RQcFBTN1A3QWxXa3prZkNtazFDeGZkUTNfMDFjS3FMeVlDSXNFalc1cUh4NzJDTm5YTmpKbHpSLXFUdnVEZExueTJrUlBndkhnY2lTSDJfRFN4QjJiRGhQc3pPUkYzZld2eG03Vm1vSFY2WTFIU1RMSUhDdkNhcWRzakZtbVhWT0ZJYmlkUFpIdlhMLXJ1VjFxdWpfT1JmOE5qaHFCOTJQUWh1UHV5MlN6TENKVjdCbVhHVVBlb3pNclNjcEFBQUFzRy1xWnFiQUU5Qm94SVFrMU1tWV9fY3lBcDBadlYyeVUyUU5QUzFGQnlv?oc=5",
-      "age_h": 3.7,
+      "age_h": 12.3,
       "when": "2026-11-29T09:20:50+00:00"
     },
     {
       "title": "US Bitcoin CPI falls 5.98% month-on-month in October - Crypto Briefing",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YZG5CdU83VFVEU2hpSFlYRS1WeTVLVmV5WjR1aHl2OHRmYWpEbzFTY2ltenVkdk5NWE5xVEJnXzczaXBzUVlQU3JiSC1KOTBUaUY4eE5IMERTOUZBY21NMGU5YTMydk0?oc=5",
-      "age_h": 7.5,
+      "age_h": 16.1,
       "when": "2026-11-29T05:33:28+00:00"
     },
     {
-      "title": "Japanese Yen Forecast: USD/JPY Bulls Falter at Major Resistance—Critical Range Break in Focus - StoneX",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVXNvd3lkcnJRNHhMSGdlV0IzdVUySEt3elJHY3FEbUN1Ulp6RmtqZk9pbDkyeW50SFBxTC03clBGOEN6b09KSGp6ZW04M1lqY2JreGU1TDhSMWRkODRHY2hjZUR6UEtfeXBFOGp3QUswWTVYM1VYQ0taN1lUcHVRUC0tV1I0NGhrYVVyd0RLc3RJLVI1ei1rWlVWZWFMd3ZsZkE4OG9ITFl3YTd2azB1b1BPbUkxMWIyRDVuZ3dVR1NBMXFFMWVLYnprdkkwemFvdjEzTGMyUQ?oc=5",
-      "age_h": 11.6,
-      "when": "2026-11-29T01:32:23+00:00"
+      "title": "Dollar Holds Firm: Can the Stock Market Rebound Last? - DailyForex",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORnR1WTBRb3lYdl8wWFhwaXU1UzdCNHJhSmtxczRFVkFwQWUyM1ZuVnNPZ2tnUWhQRVdNeEJVRnY0LWRfVVZORzY1ZjJ3aWVDZDVBUFJ3Z2pnQVdsT2M2N3JLbi1PR2dnMzdYQ1hOMXp5SWNwY1pjRDFjS2hCUUY3U2VCb2d6dXMwcEh2V2pTZDhhOU81eTdadkl6dDhuUWFOUjBWUjd0c09uZktCaFE?oc=5",
+      "age_h": 8.4,
+      "when": "2026-11-29T13:11:40+00:00"
     },
     {
-      "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation - Bloomberg.com",
+      "title": "Nvidia’s governance back in spotlight as Jensen Huang heads to Washington - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjJmQXRVTGJBVDg0ZTA2S3hOcFBtNG5kZ0VNWFFBQ3Z3Ti13Wi0yME1TNDlpVE45N09aT3liTmRwck03TlVYUld2UGtPWGQwRk90WTF3QlVid094R0IyLTRoSzRGVldaNldlemRQMlRhQ2laWDZJV1h1dlpFMEJKaFpmem8?oc=5",
+      "age_h": 3.4,
+      "when": "2026-11-29T18:15:03+00:00"
+    },
+    {
+      "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
-      "age_h": 16.1,
-      "when": "2026-11-28T21:00:00+00:00"
+      "age_h": 4.7,
+      "when": "2026-11-29T16:54:14+00:00"
     },
     {
-      "title": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdEdjZzlnRFprbmRGRlQybVdEYzhtbkU1UDRhSVRhbFBtQW1ubEtIcUR4bmRvaURaMmdTejVGalh6Qk5hNGVIYXdfTGxONWJSc29MVkpwZnJKa3psc2tsZmJYSnpYbFRNWE1yTUJnV2NLcGJlUDdER0xiRjg3X2FyUGFaNUloR1ZzTEFLZ0pQSWtTak9JR1dDMjd3WXVsZ1NuR2YtYmhiWmotQjBLVmJGS0NlLWVjVjNvN291eUJjOURpSWsyLUNmaXhzRXRwMWMySEY2LU55ZktaSzREd2llZg?oc=5",
-      "age_h": 4.4,
-      "when": "2026-11-29T08:41:35+00:00"
-    },
-    {
-      "title": "After U.S. Stocks Surge 5.6% in a Single Week, Nonfarm Payrolls and Jensen Huang's Congressional Testimony Take Center Stage - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11VTBvRWtXQldSZm5EVlAzdWNUY0VrTDE0NzE5ZjJfcnN6WUxucjcxM2xuWks1RFp1bEo4Wi1xTDJiaG83R1dISGlGd2ZpOWVxOEhuWWh0c0V5bnYzaUR6UDlxZ2JmYVFzNU9MTldOU19QYVlWMFE?oc=5",
-      "age_h": 15.5,
-      "when": "2026-11-28T21:35:00+00:00"
+      "title": "Nonfarm Payrolls, Jensen Huang's Senate Testimony Anchor Next Week's Macro Calendar - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZDdHdk92Wk1iWWdaWUVLdElvdDAzZ2ZqRXFHb1hqVzRRN01qc0RURVNfUWNENVBJazJSbk92bWs0UEhKQzlFanppQTFRYVZjazJTUWhSR2pmWkN6alYwZlNPMlFmMUEtR2Q2b0xqOFVReVdvQXRFNVRnMTduaWE1M0hNdkVPdUpPRUs1ZWxEazE1T2IxNzh3bFZpYlZhY29Rb1dNOFRuRm1tZkRteExlQTJLcE5XZ0ZWY0pVQ0lidWJKaWVsMmVPR0ZpUkZjeGtSSXhIMURWeGlDa3ZPSnc?oc=5",
+      "age_h": 8.4,
+      "when": "2026-11-29T13:14:56+00:00"
     },
     {
       "title": "The Week Ahead: Jensen Huang Attends Congressional Hearing, Nvidia GTC Washington and AWS Kick Off, US November Nonfarm Payrolls Take Center Stage - TradingKey",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdVZiS3VQdVJxWnIxZ3NMQmU4eXAyWGtjWThSa0VJRVhlYUNDSnUyWEFIRG5sS1JWYlZoSF9uNnhFQkZxVEtpbUs5X0pGSzEycG5oblprREdjU3p0d1dTVWFkdThMOEpKcHRPNGMyZWlHWVVEeVBaU0t3M2RzVzZUNHFuZmFXRVZ6Z1c2OUE3bmxITlZBelZnaXE0TUZHMG5HM20wb09ueTMxZ3hXckhUdWUwenRZUUJrRDhveHBpTzhudUFEUWt5ZnV1N1c?oc=5",
-      "age_h": 11.8,
-      "when": "2026-11-29T01:16:03+00:00"
+      "age_h": 9.6,
+      "when": "2026-11-29T12:04:35+00:00"
+    },
+    {
+      "title": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdEdjZzlnRFprbmRGRlQybVdEYzhtbkU1UDRhSVRhbFBtQW1ubEtIcUR4bmRvaURaMmdTejVGalh6Qk5hNGVIYXdfTGxONWJSc29MVkpwZnJKa3psc2tsZmJYSnpYbFRNWE1yTUJnV2NLcGJlUDdER0xiRjg3X2FyUGFaNUloR1ZzTEFLZ0pQSWtTak9JR1dDMjd3WXVsZ1NuR2YtYmhiWmotQjBLVmJGS0NlLWVjVjNvN291eUJjOURpSWsyLUNmaXhzRXRwMWMySEY2LU55ZktaSzREd2llZg?oc=5",
+      "age_h": 12.9,
+      "when": "2026-11-29T08:41:35+00:00"
     },
     {
       "title": "This Week in Macro and Crypto: US Jobless Claims, Unemployment Rate and More - bloomingbit",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12dlNidEFFdlUyRy1RODg4OXczLVNXWThTRzdhSldFbmNOTlR0ZFVja18wMlMtal85bjdLdXFhZXVZeVRNTmhIdTZYSVV1WVdSZlBEVg?oc=5",
-      "age_h": 4.2,
+      "age_h": 12.8,
       "when": "2026-11-29T08:52:00+00:00"
     }
   ],
