@@ -1,37 +1,73 @@
-# 外汇新闻简报 — 2026-12-07 03:09 UTC
+# 外汇新闻简报 — 2026-12-07 14:55 UTC
 
-## ✅ 今日未检测到高影响事件
+## ⛔ 今日检测到高影响事件
 
-> 常规交易时段。注意这个检测基于新闻标题,不是官方日历 ——
-> 重要数据请以 ForexFactory 或你券商的日历为准。
+- **美国CPI** — US Dollar Index (DXY) retakes 105.00 as focus shifts to FOMC meeting, US CPI - www.tmgm.co
+- **联储/FOMC** — US Dollar Index (DXY) retakes 105.00 as focus shifts to FOMC meeting, US CPI - www.tmgm.co
+- **欧央行** — EUR/USD Forecast: Fed Rates, ECB Inflation and Euro Outlook - Equiti Global
+- **英央行** — Markets price a December BoE hike, economists don't: can Bailey settle it? - investingLive
+- **澳联储** — AUD/USD Signal: Brace for Volatility Ahead of Fed and RBA Interest Rate Decision - Insuran
+- **非农就业** — Soft November jobs report 'seals the deal' for December rate hike - InvestmentNews
+
+> **机器的动作:数据前后不开新仓。**
+> 20 点止损在数据发布时不是止损 —— 汇价几秒内跳数十点,
+> 成交价落在止损之外,20 点的风险会变成实际亏 50 点。
 
 ## 美元
 
-_24 小时内无新headline_
+- (11.2h前) [US Dollar Index (DXY) retakes 105.00 as focus shifts to FOMC meeting, US CPI - www.tmgm.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQekNNYXFfXzItVGpiSWk1LWZ1a21SNzZORTQyX0xXYm1HZmN1LWQ1cE0tRkp1eUp0bHREcC1zS3ZJWGIybW5PMElrMjY5emZzNWlzb3NyNXc4ckpSQTEyYjlwdXljdmVhaVVWczdaTmUxRE94OGtvd2tmck9hMnV2aFc4aEhnZVp0dXBfbVZybG4wVTVOVDgwaXJRTGpuVWc5TVNzTFhsbTNpZnlacWtaVm9MN19YU1BlZmUzcXZ2R2hYOUExV0hGeHcyTTZGTzd3dXR2dw?oc=5)
+- (10.1h前) [105.00 Reclaimed: US Dollar Index (DXY) in Focus Ahead of FOMC Meeting, US CPI - www.tmgm.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQmUxYXJ0OUIyb0NkUGdVT0h4Y2x2cnVCMW1nTmg2NjJ3b2RsRGpoRXVKbXVUMjlSbFN1V2Jya1FUMkd0YUpaRDNMa2NvcGFpLW9qVGtUdF9ZV0RjeGM2NHJLZmFQeld5bmw5VXFsYU40Z3hzdy1OMEdhQjRGRnhLd2ZFdi03WHo0bWJPTGlIb3hDdVhxdEFHcGliU19rRzFWUTlmZ0l1Wk5pUjZVRm52a1V2OFlJWndYQzNDU1R6ekVSSHc5QmpVZXVyU2J1OUk5YlVPSGp3?oc=5)
+- (10.7h前) [US Dollar Index (DXY) reclaims 105.00 as FOMC meeting and US CPI come into focus - www.tmgm.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU2FTT1FuNnc5bEtsOUVPQUQ3TTRGbTV6b0U1NlBjcFBwSnFzZG5rZGRValVOWWt0RVVybVl2M1J4dm1BbnBza21QVk16aVNqZWVjTWZwWWNtTDR1RnBzT3NOcGtzc2toWWpQV0QtMkYzd2tVVmprZVdvaEcxbTBCd0ZNVG01UWNRRGt4NjVqU1U1Z0ZBd2VVVjBycXFEUGNvSHYyVnJwQklXUjBpaVVsLXhvblhuRXJNbTRQUU1iLXlrT3JkZmlIeTRZRmxsM3VNczh6YU15Q04?oc=5)
+- (5.5h前) [Weak NFP brings economic strength into question as United States Dollar Index corrects - www.tmgm.com](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOakpZcFJzc3pVTVlIY0lYdkVTSVZZOF9leVJ5d1JlamhRdDlOYjUwY0o0NTVveHdwTTV3S3dncE43X29lRV9WcWN3dUVmSjVIU0NSSFlkUFI0dF91R2t2LTRDck5Say1oaTlVaGY3aXV5UFpSWl9heWFxbXhxcW4tUDZxVm1NZHZfSzVPeUs0bXhfWEZkOFNGdGlYX2hxMVVFM3JLTG5hYjVsT3hoM05TanF3czJsWXdrRkZnTUNob2V0RjdhZmdQcUtvSlU1Y2VveEViZFFlYjNkSVlZYlU2djZxc3llSDVLckE?oc=5)
+- (14.3h前) [US Dollar Outlook: The Fed may need to shake the tree - FOREX.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbkc4NldqclQzZm5DMFdzUmZyMzhZSU5WcDJMUmx4TWR4cmVIaXlqUzdEaWhBbGtYY01qVlBlLTA1NkF3WnEyY3pRNWljdnhjVURIZmk2VGpaQXRIUUx5NW5nNDlwcU1URVl2VVhVZktOUDdXdng4U0daRFNxVlBRY1BNTF84T3dGY3h5cEU1QmhnbDBla1c1a2hmZXc?oc=5)
 
 ## 美联储
 
-_24 小时内无新headline_
+- (4.9h前) [As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace - The New York Times](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXo5SnQxbURxZlFyU05zZU5OektqRkJ4M3BORmJ3NklneWxCdmxSVjgtNFQyRXdKSlNYVkhXRXN5dDA1b2E4SzYzZjdSSUNGY29xMUtXekRSSmJQRHUtdlpIT1lwZm5jNFZKaG83VEhYVU4zZV9XaHdaRTM3SjliZjVORVN2aDlnREllUmpiMzg?oc=5)
+- (13.6h前) [Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGNvNmhkVV8ySDR5ZWdHMmtxclM3cUR6Z05HMDBMZE1mc1UzX0VUeENSQUs0OEx1bUdYVml4NEs2UzVzLTFJQ0FwM2xwcVFFcHhPZEIyNHh4STBqLXhCNUp6cG51cWxkU01NbTNtYkpZblRfRjV4TjhDVTRhSkVja090TUcwa1pZc0dNalQtNkpUdWVXMFIzQTNfMUdxUmxTREJzeEVJTmNOOUtPM2QxNjlR?oc=5)
+- (2.5h前) [US payroll slowdown complicates Fed rate decision ahead of meeting - Crypto Briefing](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUTBLQm9DZnBhUExoRDhWdGtNSHdyUFZEODFQdHRQWUNzYTVHSl8yMEVOUk82OGJmTEk3NHlLel93TnRLZXVpdHExNmQtV3pQZHZjSG5HNm5KVTNJSXZxY2tzNjhmSkZoSUFCQmVaY0w4cm9GT3lOTDNlbTBHNHVIa3FnQjVHUzlBdGRaVGFSMnd4RjJEOXM5U2l3?oc=5)
+- (15.4h前) [Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5)
+- (14.4h前) [Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut - The Hill](https://news.google.com/rss/articles/CBMijAFBVV95cUxOam9HSUlVNGozXzFDWEZINlN1MHVxYkw4cHdCcUJpaWVYOUFXaEpyQWtkT3RQeHNMMVRGUXNGdEM5dDBHZjVFd1k5Z1ZnakYwOFAzZGU3elJJODNfb0F0UGdGQ3dOdUk3eFlMSlIyVmZldUI1VmhkWVNMYUFHYk5lckVqRG85b0c2a1A1QtIBkgFBVV95cUxPNnZHRzBoRWpKbEdhaTJlMjh6U1JNUkpxY19YMEFLNGRidmUzVzFuUkxzRy02M01OMEFfNE1EbnpzNEVjYXAzQVdEV1pMakVfLUVDV0dhbEZ5Q1AzZ1JoR1NxZ0dlNERTQXhQbm5pX1Q4YU9pRmMzUGhjVGMxeVllT3RPeFJmXzV3MWFmNUlhSGkzUQ?oc=5)
 
 ## 欧元/欧央行
 
-_24 小时内无新headline_
+- (6.0h前) [EUR/USD Forecast: Fed Rates, ECB Inflation and Euro Outlook - Equiti Global](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVW9sTmhtc0VKYmtnUjIwWVZMT3ZQLV85ZmNleVptUFR0RjVJMzVjYVFkZXczRkQ0Mnl3SE9NZ21vcGpTdFJZY3Q2Ylhkek5XYnRVUGNySnZVQ3BDMW03dFJHbUxXa3p0Ymh2b1JkNDZydHgyMERrWTBEa3FWaE5DU09xVWI3aFRzZV9JUXhXaUVCOTFJWXc?oc=5)
+- (9.4h前) [EUR/USD Price Forecast: Declines below 1.0850, retains bearish tone amid oversold conditions - FXStreet](https://news.google.com/rss/articles/CBMizAFBVV95cUxPM3BiVVNUc2s0TmZRWDlLakZHMTk2YjFmalhVY3FNX3VVUzBXWkhJcjRUcEdVWGgzRHpIRjFiNUJrZWJUNG0tU1lvTG1SX3R1bkNuRjFNQkFFUndXU01yY0hUVy1rc1JETmlNaDVSQmRzUjNpb0pYaDFtZ05nYTVQY0JNYzcxZWFwWlpZTExidzVvdjRHLWhNS2pPQjFndlJDWm5JQXJ2QWRuRDkweDJxMWNtazI3NFFzUEpKSE1YX3hDT2R4d0FGaXJ6cVA?oc=5)
+- (8.7h前) [EUR/USD Price Forecast: Slips below 1.0850 as bearish bias persists despite oversold conditions - www.tmgm.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSlpZVXN1ZWdzZDRMbGlYdHg4LXBJOHlxYVZ3dWdnQ054alJFZEh6R1R5VnJ0TmhudENwZ2U5c0Y0V3RsNUxTYW9KSWlGdDFSei1Yb0Q4QlFhcUlJYXNmNkdKNjhhRmZoLUR1VWQ0bE5VSTdRTlJ5V3dLS2ZrU2xnMVZ1Q3g0QVFsVHZiUFF6UjJadjJsaF9nQTUxWEw5ZXZ2Zjd2alItTGFtMzZfTDRINGxhQ1dGbG54endtM3lTajZxdDk2dFZic2NjVVNqelMtcDViWlJZUWtTV3FUd09TcmxFNFAzVTJxSHl0WjNhaw?oc=5)
+- (13.6h前) [Soft US NFP data fail to stop euro falling below 1.0850 - www.tmgm.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGZ5dG9UUmtRellQcXZqdTJuSkN5eWg4N2xaMVZDR256Z05nbWFWYlV3bmpYSGJTbUpHR19rS3o2NkJZTS1qUU1zNGFuOTg2QzRuOGdJY0R2SEpOaUY3eUhTVGlSUmVMS1BhTUJ6SkE4dzgzbTYtUGxXOVIyOWpONy1IOEhEZ1p0LWpjeVZUTVBvM0lER0x6SEtkelRVQ0RwWnl6TWRNa3FuNzY0R3JNMzFYMmdVNm5JWXc?oc=5)
+- (23.9h前) [Dollar strength dominates FX markets - Kuwait Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmUxTDdhNWJacU5VMllLbWsyUDc2bHRPMGQwUmVlZGxjaFJ5eDJCR0JvMzVrNDFnbDdmNXB0MGZ3WjNzaEM5cENKSDV6dmxxZGdralN2TEk3QVhzWjBpc3R1d3RFSlowd1hhLVFEMWRGWk5wbVBmZ3QtOXlGRGlYMHFXZi1zZS1JTkpuTtIBkAFBVV95cUxObDNMLUVyNkJFVDliazdHMk5LZWlRRTAxV204WG9sT2xaczJtTmY1ODI2SHhVQnVlSWhTcGpmTlNvc2pYbHNSTXhFMHRiZko5ckx2SVltMUlETnNGMUhOaGZtb1B6Q1JCa21qdndHR1BRRXNwSGNQb3hiR2FoUXdiUmxJMU00QWI3UjJaUnJDZmw?oc=5)
 
 ## 英镑/英央行
 
-_24 小时内无新headline_
+- (2.9h前) [Euro gains against British Pound despite weaker Eurozone investor confidence - FXStreet](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTzBhQXZ1TF9FeXJSOXBGUjczTzhUSmN1ZF9jMXhJWXdjT1lXUW83c1RlX2RRSUZCeWptdkNnTGkwTEhWRFJrb0dGVVhfWFpWdGJDcWtyQUxxdzI1SHpxOEwxYURWQXJLZkgzV2wwaDBCeDd3X00xYjJjMzViRXUtX1lpaGlMUEpwWGRHV0IwV2M2THRwLXdiT2YyaVplcl9ubUJ2SWpVWGktOG1QQU90cUJyWGFnbUhkOEFz?oc=5)
+- (1.2h前) [Weaker Eurozone investor confidence fails to halt Euro gains against British Pound - www.tmgm.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZU1sNjgyRlB5YTNiUEVOSXF1VDV6SkJGSHhYU3VVZGhOSlJsbWNXV1NCa3NXWW9HV3dRak9FUUVhWlZnRC14WlpteGNjdjMtMVZGX3pXUHRzRjFxM2J1LXJ4RUR4T0NEV2F4Ynl0bUs5QVZmU1FKT2ZYblBFczI0c3NiZi1KWEVvcFkyTXdYQjFFMjdPUkw3dmgyREliZ0JRWkZpajNtblBCTWZiRlZMRG55Tk9Ja2hhLUlYbkd3eExqMFdZZmRsMkRIV0RfRng3ZXlBRk1LUnZaRm8?oc=5)
+- (5.4h前) [Pound-to-Dollar Staying Under Pressure This Week - Pound Sterling Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjNWd3EtZkxDSlhEVUlKc1ppZzhJaVJUZTFTWkVUV3RxeS10aUlEWU5kNzJIS2Z3Z25yLWZwdnM2ZlBxMjF4cm15NUxGNkd1eDNsVURQUElRVmgwSWFDa0ltenVBb25nZjFNVFlpQ0JocUlaOXgyaS16Vno2WFRwZVJHLTBsNzF4QXB5US1NWGRHeDNqZGNBaWdybDQ3TGJ3dFU3dFdraw?oc=5)
+- (12.3h前) [Markets price a December BoE hike, economists don't: can Bailey settle it? - investingLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1V2Wms5dTZVTUl4Sl9RSkg0dDFnMVdXYzk2amo1MVVvOHBjSXVqbTBpd0RxZ0UwU3FyOFpFQzhlVXNlbjR3OERKYVJOMzc3dkpERl8wTGo2TXpPOEJjdURjdlVCTjN2WkRQWmQ4NHNma2xGYmlUZ0dFbGp2eE5ZRk1nTWQ1OGRTY0JCNFNQZkxnYThxazhnZ0FlS1ItVDN3aFVHWkU3aUVVZlVIX3JDWGN3?oc=5)
+- (2.0h前) [GBP/USD Holds Below 1.3000 as Markets Await Fed Decision and Bank of England Signals - VT Markets](https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0hBa0VVcHlrNUtMSkNkX0NMWUJVcTlpY3VKMWlCaEZlc1pESTUzYm9pSGJIeENqSVl3cUFXLXk3TU1seWVBY1FNb1dSUDN0RFA4UDNYSjlaamE1LTdpTTZILVZRU0JIQzE3NW4wZjRZLWFrQ3JWRThYd2tXUThZcXJhcjBseFBONXE5dXFsdDlza2d5YjJUWkI0YmFPZFcwUVBsWG9nTjd0c2ZJWG5Sa2NIa2tmcHEzeU4zcERtZHZaR281WEVRNFVlWGI?oc=5)
 
 ## 澳元/澳联储
 
-_24 小时内无新headline_
+- (2.0h前) [AUD/USD Signal: Brace for Volatility Ahead of Fed and RBA Interest Rate Decision - InsuranceNewsNet](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN3dqczhQU0tGbVowMDRRcHBNYl9PSDY5bmZ6QjhNY0pFQlFacUFzQ2xyMU0zVWtXLXFBWEVMbnVwWlNTZFhKZlhXWFJxUm00Rm45Z01XNW1zRUJCdFNUdWx5ZXFmeWhrOXAxVVEwSUsyVlMtWi04U3hUd0VGb1Z5Rl80d3ZZeFVWVEJmWU1MVmNfYVRPSm1nRW9vVnV3R2tPclRINHZTOTdWbUxvb2E5N2hucnpqSlhV?oc=5)
+- (1.9h前) [Australian Dollar faces an RBA hold at 4.85%, an 18-year record high - FXStreet](https://news.google.com/rss/articles/CBMisgFBVV95cUxPSGRqOFNEN0NlLS14QlNaQ053RTZWbWIxUUZVRVhPVHNVTEZuQVhCWTFxWVVnTFJsTjdjZmEzX2FDa1dwbXhYUUxIcjZsT010Q3NFbXA4bTBMOXprQzhIY3RxZEkzVmRBZ3R4ZHR3RnVodUxhU1hITHRmVU1aWW9ON3VCWWU4TFVWRG5JT3N1cWRDT0VkUk9aSnVPaU1sZEtwODRvSDcyNzh3V29YVTBjNXBR?oc=5)
+- (16.5h前) [Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD - FOREX.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxON01RS19LYzAzeDFvMU1wTEhzNTJyNlFaR0R5bC04M1BjU1RYX3FFNWR0X3RveVZyTU05dzFHckE5WmlxTTdIVnY1c0dEUmxUclQ1a3ZWV1VRMm5ubWdHUjVFekVENXhUOVdWMnpXYnJJVXZjOTBsWXR2NmFjR0Juc251dnJGeFdDeUlwWktwMkNpdmlNMTVUeWlBbGpJaTh1bG5QM2lxa3lLSC1sNXFOZkg0TWpVSDVta2hETURlVGN2MjFEbDJfSdIByAFBVV95cUxON01RS19LYzAzeDFvMU1wTEhzNTJyNlFaR0R5bC04M1BjU1RYX3FFNWR0X3RveVZyTU05dzFHckE5WmlxTTdIVnY1c0dEUmxUclQ1a3ZWV1VRMm5ubWdHUjVFekVENXhUOVdWMnpXYnJJVXZjOTBsWXR2NmFjR0Juc251dnJGeFdDeUlwWktwMkNpdmlNMTVUeWlBbGpJaTh1bG5QM2lxa3lLSC1sNXFOZkg0TWpVSDVta2hETURlVGN2MjFEbDJfSQ?oc=5)
+- (9.7h前) [Aussie dollar hits one-year low as traders test RBA nerve - AFR](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNURIYXdKNmZFYzJUcHE1OUViV0h2WktJVmZYTWtsWm9UMjZLYjZQRDRMQ1VYMElLcmR3Wk83akxoajQzNWpZZG50MTJob3hmTEpIRTM3NHdWdlROZ0JWbE92YkVDWWhQVTNIbnJYSk9EaWUxcDZNaTlyQnhEUlRkM2k2YW5zUThtS2ZqdGZwckgxZW1UaUw0c1RoNXdreGxILS14NWdWeXUwSXdpNDN5aWg0aDE?oc=5)
+- (5.8h前) [Australian Dollar: Prolonged RBA hold expected to provide modest support – BBH - www.tmgm.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3lkY0plWHZxTDA2NjUtdi11cUsxaFo5bFlJSTVZa0lLNWxRQ2VHN0FzMEJKdjRKUmE1dEEwT2xXZ1hhZG9xLUZRcko4MjJsalZPLXBESUdTZlNvTUJ2bnZ1QTVIRzdpWjBtYkRaV0hsa3hHV1kzUXVDV1ZjQlg3UXVWTkprUWpqRzZLR0FMNEJERDExU2N6eDZxUTZXVVRSWWFGdGNkbXJZSVFwNENZZTU1S181Tzc1U0lqZV90UDQ2Q3dxbl9hMWJCbjlhQTQ?oc=5)
 
 ## 通胀数据
 
-_24 小时内无新headline_
+- (2.8h前) [The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry? - MarketWatch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5)
+- (5.0h前) [Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead - CoinDesk](https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0llYm8zOENNLXZjV05xZG14cnlBVkJncm5PNXFWLU1XRENET214UUgtTmo2LVNfb3R1ZGRlMDdlOThldGpxbFd3ZmxTYl95STdZZzVYc21OcDZRQkl2a2VYZkZtTmRlU2huYWhCVGJpcGpOamh0cHluRk1OUHBCVzV3azdUQjZvZ2o2Rl9CekI5c2JpQ185N0hCZmZsekVqQzJzaXFKNHRUa2RUVEhhRWM5RURZeHhDQlE?oc=5)
+- (0.3h前) [Gold faces a fresh test with Fed decision and inflation data looming - FXStreet](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0VETlQ5Ql9YVEhrYnhEbkpmRE9YbFZPWWJfelhuMGt3LXNfaWFLRklfN01IaE5aRUY0cGZrMTdNbF9tMkgwQzIzNkI4RzdYY0dvVDdhWE5meFhZYXhqemtMb0pRRGdyLXhzSWFRTGVkamtVaTk3YnVqTjJSQUs2QWdHWG1QUzM3S1VlMUEtQUZsVmlFeS1hMTlFRi1jUUZ0cm53RHFURlEyX2dOaWZpcWpENTZoLTNBTVdCckxiNEg?oc=5)
+- (16.5h前) [Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD - FOREX.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdXMwZlV0VUNXal9YcFBUdmN0WldQYUduaDIza1FZdEhyVjYyTWItajI4cExkaS0wNzU3YXBoR2FYblk3ekxZbENnTHZfVWluMmdfZDItYjZrQVpGRmotcXFJOXZJNWlNSVByTGVFaFl6VExYYzU1bUJjZWZMaHhFZklKZnhUNjE0ZXdZSUdkU3JsY2JTNGREUEVFbHdiRlAyMTUyLTZUYXdtZVlhb0lRNTNqRzZJdU9xajA5c9IByAFBVV95cUxON01RS19LYzAzeDFvMU1wTEhzNTJyNlFaR0R5bC04M1BjU1RYX3FFNWR0X3RveVZyTU05dzFHckE5WmlxTTdIVnY1c0dEUmxUclQ1a3ZWV1VRMm5ubWdHUjVFekVENXhUOVdWMnpXYnJJVXZjOTBsWXR2NmFjR0Juc251dnJGeFdDeUlwWktwMkNpdmlNMTVUeWlBbGpJaTh1bG5QM2lxa3lLSC1sNXFOZkg0TWpVSDVta2hETURlVGN2MjFEbDJfSQ?oc=5)
+- (1.3h前) [Gold, silver price outlook: Can the recent rebound continue? Key levels to watch as Fed decision, US inflation data loom - Livemint](https://news.google.com/rss/articles/CBMikgJBVV95cUxOcVZQT18zWU4xSlhBN1FHeENVZDZGUnJuSDE4eTBUQnh5VnlJNy1reXZRMFVUdnNsZ2ZWa0gtejBDUHM2WGNvZDk1aWEwUjlHa1JxYjZGNFEwSGJESkJxdWFXRWh6WGxXMWVBX3c0d19MOUhEdGNKeHBYakJiWHVyZ1NaTmtTZkR4YkpKLXJhbGVxV29QbG5IcFZ5LThWeGZpejQ3bEc5WUxvckloOU9IdGJMWFhITVpYMExHVnFmSXNDb2lSTUVRZWxVbzh1UWNuU3VPOFlIb0dFWF8tTGNhSk5mSlVlaTd3TkluMGlsNHNfVy1TNVhlS3lUaDJadWZqVnNBd1B5X3pTMXpZT0s3cy1B0gGXAkFVX3lxTE1PZVpBN1ZNVzFRem9HaHg1UllzMlBKSlRPZnV0RGstWnVZLVNpSGVUbFdUcDRZZXJXUnVXUlRPbkJmdHV5b05QRXZ0WWpXMzRtd0p2QkQ0TVFkQTVhZWVYR0U2RXE3dGE3eWV1SC1zVU9tbmZ5Z1l5U2tqWlFZZ1Zvcjk5MVRSV01vZGtKNk9SX2lXeHlocGZISnJHM0ttZ3VEV3Y3eWpqVXhMV19PczEzY3ZlelkxcDl6RmhKb09nN2JTb09INlFJMVpNS0VvNHVEbU9GdEI1SkdoNEpVeHI1OUZBLWN1VElEX21Sa01fLWxQQ3A0V0tOSU9sVk5vdUk5OXl0SWFoRU95eWotVlRLZE5Oa1Fpdw?oc=5)
 
 ## 就业数据
 
-_24 小时内无新headline_
+- (3.9h前) [Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade - CNBC](https://news.google.com/rss/articles/CBMic0FVX3lxTFBCWmpwU1Rxc3lDRmpXSkc1bnpnVHNuX3pLN3ViTUZEcDNUMGJyOWtxRmx1UTkxWWxQS1pXUnlMeVltVF92WmJObUFLMDAyRjU5MElSdEUxaUhhMFNLdEg5Qi05WnNKYWdhU2ZFTURaYjdVcVnSAXhBVV95cUxNNzhhVzBqalY4N3Q4Z1JTOW4zM2U4NE1WRW5hMWxEclhUbk1abjBOQ2VXZThCWWRiblNqaUMxRFFZWWNzZjB3UEdkREQzcnFEcDhVbEE0TXktT2V0S2xsOXVsZmhBaE96eGh6YWdzV2c1ZFZWQkxHSS0?oc=5)
+- (2.3h前) [Soft November jobs report 'seals the deal' for December rate hike - InvestmentNews](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdDg5VUgxRlo3SkliTGtIUjZib2xQcmhmUlctSjVBS0hwaU1mcVpxcFYwN2xiNjBTWnpmb3R4eWUtQmt6c09TOFZuVVVyRjktSW4wRzM2amlvNE44Yk42SldaWTVrc2dEMkdSa3g2MmdJaXB5N3NSbmYxTkpVNHVtS29oamVlTlFMOURMMkZIR0dTdFUtcGI4Z3hHOFBrYWVtT0JR?oc=5)
+- (0.3h前) [Nonfarm Payrolls Decline, But Rate-Hike Expectations Remain Firm - Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPVVNuTlNZZFNTXzFrMUZhdHhzdWRBYnZqWDZlUm4zS3UxZi1uWlBqYzQyN3lTOTREMzE5RmRFemVOZ1JCdGxyTmQyZDVQamMteElhdjVVSXJVWGE3TDRLRFhEYll4bnJKdkRKUFVqbnZvWmRtYXhpYUJsUzJYZHJ2b2Ffc0ZBN3pReFVIZEhuV3J0NS1WaUQ2M0lfUG13c1gtQm05bmxHbw?oc=5)
+- (12.5h前) [Crude Oil Trading Alert: Cooling U.S. Non-Farm Payrolls Data Weighs on Demand Expectations, Keeping WTI Crude Under Pressure - Moomoo](https://news.google.com/rss/articles/CBMiowFBVV95cUxOV2tJbko4ajZHbWRndHR4NU1vSEFLSmNtN2VRU1FMMzdBSC1RaTRTM2g2QXd6cFdjNzRVV1gwMkVxQjg4T2RoU0IyYVBVbXdQMzc0QVVBdUxGNzhXUEd2U2M5NzVFV1JFek94R3g3bTI2Q3pxMldnWEw2aUt6MHVlejgxUVlhY2t2R2ZrTTIyOThMN0p6dV9kdFVYUGdJV0FLMTA0?oc=5)
+- (0.5h前) [Jeremy Siegel Says ‘One And Done Might Be The Best’ For Fed As Markets Price In More Hikes In 2027 - TradingView](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQalJ6aDZNU0EwUm1Yb2xWV0NxYXViTW9rVTR5Q2hjWlIzWjRGcGI4dUFyR3JlU1FyYm5IOG9FeGhxa3Y3a1lqQnFxWWFHelUzSndPUmxab1BWUUVQNDBsUjM5TzQ1dWVia0M0ZTd6UHdScS1ucmJFYWYtUTB2R3hIX2NTQ0wwUWd1anlVNmRpY2pWSjNuUUlRcG9NbTQ0b1U0N0NrSE1IQXlnYUxGZ182aXlEZS1xWHd3LUY3bUQtb05ic3RMbnpvcHlQUjRQaWNmY2xJWnhhemFwNTZUcVU3TkdHQ0lfRk5lMVdITkF3?oc=5)
 
 ---
 
@@ -47,5 +83,3 @@ _24 小时内无新headline_
 
 **分工是故意的**:机器负责能被验证的部分(什么时候别交易),
 人负责不能被验证的部分(方向判断)。
-
-> 取数失败:美元: HTTP Error 503: Service Unavailable；美联储: HTTP Error 503: Service Unavailable；欧元/欧央行: HTTP Error 503: Service Unavailable；英镑/英央行: HTTP Error 503: Service Unavailable；澳元/澳联储: HTTP Error 503: Service Unavailable；通胀数据: HTTP Error 503: Service Unavailable；就业数据: HTTP Error 503: Service Unavailable
