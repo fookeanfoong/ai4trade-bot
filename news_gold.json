@@ -1,164 +1,192 @@
 {
-  "fetched_at": "2026-12-15T01:53:03+00:00",
+  "fetched_at": "2026-12-16T02:08:45+00:00",
   "high_impact_events": [
+    "PPI",
     "美国CPI",
-    "非农就业",
-    "PPI"
+    "GDP"
   ],
   "blackout_recommended": true,
   "items": [
     {
-      "title": "Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff - www.stonex.com",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGtyVEt3WmYzM0tzaHl6TUJFcEZSZHhZR1c0Q2RBcXd6ek0tOW5lRFpWYV8tcHdXbEs4RUg2UFlLZUh2MXJhRV9RLU5sVTQwS1l2T0JRR2FlT1lRck5TNndZOUxUbXlraFZKdGZTenI1aGVQckRDTHVwRjVHOFNjeFVyTFNkRTFhV2VyNl9QRk55ZFVxMVpUOFUxdjA5dE5lRnhyS2ppNnhWbktPTmc1bXBqX0ZGZEhOaEJCUzhZVVQ4LVFkU2U1aw?oc=5",
-      "age_h": 11.1,
-      "when": "2026-12-14T14:46:05+00:00"
+      "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As Dollar Retreats From Yearly Highs - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQekVHel9FZnU3Y3JMUndvSDBMbFg1VUQwdDVrSEhFaWRLWXUxcjMyamRlTE15R3RHTVpIb1FyT2FjclAtbGZOa0stNGxCNWFxbmZZdGdzMUxlWm9INERFWVJjWklqTzZEZ0lKOVBOVUF2eVlYQmNxZndYRXNtQUYtZzYxaE9ESkZNT2loaHFMQmptbkZrX193Y3c4X1E5RHlEalZrRjY4elUwajhrNHU3MEtKVl9seDI2X0l2WDNobG9DT2RzSXdvTmVuSk5OUXlKS1ptWkhR?oc=5",
+      "age_h": 1.6,
+      "when": "2026-12-16T00:30:03+00:00"
     },
     {
-      "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQVQ4WFNEUlBWNXhlNGFNa1RxWFJYOEJfcEh1blRGazhGS0pCVUwycnpNOEhpeUFlc1hWUnU2Vm1uRllVRnUtVGJoZnpOanZSME9RcUFiWnd2M1M2amhuQmNWSF9DM19CbTBoS1czMXNlTTYtejQtM2ZFc1NuRGt4MzMzNFVyckhPZmRETlBwWnFIZjFfbGMwU1FKd2IyZC1TOGE4M1ZpaWNzcHlTRzEwdUU4ZG8zWlFVR1FjUnZybm1IRTJzUXc?oc=5",
-      "age_h": 1.0,
-      "when": "2026-12-15T00:52:38+00:00"
+      "title": "Gold Analysis: Is XAU/USD Losing Momentum? - FOREX.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMkh6UXdkZnVnZmVpWGd1WWpCeHVCNzNRTl9udHBIN0JVU01BWmFfMENiOU1nY19JVk83RlViUlRaTkdjTG4ybWd3NkhXejdmUGtqNnZUdWZhSHp4d2tFSUptSllIakU0bkNBVzl1VURIX3l2ZWJ4d3BiX3UwSC1tM25DYXJIQnFOU3hmR3JkZlc?oc=5",
+      "age_h": 8.8,
+      "when": "2026-12-15T17:20:22+00:00"
     },
     {
-      "title": "Gold outlook: XAU/USD struggles to find support as dollar extends rally - FOREX.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZHdneS1hX1VpaUx4M3dESm03SXlQeS0wUHNUVkFfSlNrZXRBM0ZhTklpaGtJUjBzaEZrbTd4NktKNGpPVVVVSTd2aGNEVVJucU93bzkxQjBYYWx2ajF0cUdoSlBOQ29nLXdjQzgtVG9BZDllU25VekxWMTdXUmw0NEQzRjNicWhFU05rT29qcTNVXzM4S0pyYmtKdGVSdDNyaHhIQ3VXTERYM1ZLRGlkRVQ1bW1UUUxQ?oc=5",
+      "title": "Gold Price Today: XAU/USD Faces Selling Pressure Ahead of US PPI Data - Coinpedia",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWEVZSnhUUG9WcGdkbGg1Q2hNMnJzWFdBRVFrOTJBMGlIeWIxajZtZFNaX0x0OG1MTUZxcm42NzBHQXBfSWlnUnFNbFZzTWlTYzhnVWJPNmlHOUJ5cVc1VmNqM1BaV0lMUkl3cGlwMFJGVmRxZzJzOGxHMHN4NVUtWWxHWGdXSXdvbmpxOThnN0lFQ2o5RjBEUVFTZ2pjbWQyYzhDeXlEZWw3alAx0gHoAUFVX3lxTFB3bGNlQk1taGJXMDF3NE4xRkRmX1d0amJDeWZHUW9LX2V4NlQ3OU55anZNNEVLcmxrRWluVzdCTXFLbmRBYmZJRm03aUM0VDJVNXdEdGRuZjREUHpaRGtnWTZqOWpoQWppUFcyUml4UlUzemt3bFAzampZQ2lCWnJROEtYcFlUeGNUelN5anpOSVVzMVN1eWV2Q0NMYm9EMUZQeDBMR2RhVWpuZzNza0I1aHYtcUlvZ3RyclVoeGR3U3UwUVhMX0xlbTNKeDJnbTZHOXFzbGdOM1FFdlh2UmpLV2c0MUxWcGQ?oc=5",
+      "age_h": 19.3,
+      "when": "2026-12-15T06:49:56+00:00"
+    },
+    {
+      "title": "Gold holds gains but hawkish Fed outlook remains a headwind - FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMHJoaHJpUHU3M25DaWdTWGpPdjNtbF9TdVF5cS1YYUNjQW13eEZNMldScmVKLW5idjdwOTFHbVAyN0p2VFFhamNmOEQ5R1JMY0tZVHdwWFhaSnVfXzBSMXpjbWVKWVlEdWJ4ekVKVzZiVHRHc0gtdVl1TExwQkxjVG54UEVCWV9wQ0NyYkpoVmpGRnZD?oc=5",
+      "age_h": 10.5,
+      "when": "2026-12-15T15:37:12+00:00"
+    },
+    {
+      "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 15, 2026 - Mitrade",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTZEeEttM0FWUTFRQ191TFIxTDB4WU9QdS1xR2MzQXM3NHdIQTU2OE90Mk1ud0dpMDJxa1U0MXFZRWdrUXdVLUhfX3AyRndpalFudjlNMlZNRGE1dzFnS3h5NHRfV1dmX0dWMTRBeUlseWZtSkVQZzdUcFdMckRXMUZTVVRoTzRSNkI0VEZrUTJhZ1U?oc=5",
+      "age_h": 23.5,
+      "when": "2026-12-15T02:39:38+00:00"
+    },
+    {
+      "title": "Will the Fed raise interest rates this year? Divided economists weigh in - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3NMLXhhYU1lOVVLWU9sY0k0SDUyQnEwMG9SZ1RzNHZobTIyYk9KWGJlOGhic3FKdlQ2NXlIVDF6SW1oRlNWZlY2NHlNLWlnNGoybzAwLWlkV3V1Q1ZtM21KS2FLTy02NEF6VjY4UmFNc2hYa21mRURlSkJYZWxtc1R3VmRYZFlKNUU3NzZiMkZGNGJZcG1xZUNCN0RQNkRndEVPb9IBqgFBVV95cUxOU1FSZ3pWOURaQUxBS296TzBtRFFGclJXTnpLYWwzZXU1Q01kcVZUczBxUDAwR3FaYmFZdzlXUWM2T0Q3TDVldm9nSVY4OERYRUtkdm5sdndPSU1ETU1yc3BuMEpXLTd2VFFZRTVQcWdMZFdEZ0EzYjhTS200RFBkZy1jbE01WVhVbEgyX1Z2dXc4MWxmbXd6cl9pSlp2TDRldkdkS2hwOVE0Zw?oc=5",
+      "age_h": 15.4,
+      "when": "2026-12-15T10:44:24+00:00"
+    },
+    {
+      "title": "Bank Indonesia Faces Tough Rate Call as Rupiah Weakness Persists - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaE14Mi1BQkt1d0xVNmVUdjZROWRYRDB0QlJHNVJCM2N1amtFZHFxdHRTSy1kNFdrRE1kMGJFMHVsODJUM1doV28yQl9sWVlQaHlXa0l1MlFrZmhsN3pkVkU0UG9ERXhvOXFkU2Z3dmlLVjFDeVR2b2tqMVFfcThDZFgzNE10X2N6OFZWWFVvUk1jRDRBWTZqdVhrb08yYkJQVWc1T3Nqd1UtN3JBM21ERXNSRzVHSGI0aS10QVFwcmlicHc?oc=5",
+      "age_h": 2.1,
+      "when": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+      "age_h": 13.6,
+      "when": "2026-12-15T12:30:00+00:00"
+    },
+    {
+      "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
+      "age_h": 14.3,
+      "when": "2026-12-15T11:48:09+00:00"
+    },
+    {
+      "title": "Robin Brooks Says Fed Won’t Pivot Until S&P 500 Falls 10%: ‘We Need A Tantrum’ - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcWRwX2dvbzBIdHVNTnJqTmlxbldWdDRETzJEaldXcHVEbDR0UEZtamNzVFZtUTJpRWZsZTl6RXBVbEFGTmFTVEVQT29aSEwzQ0FCMVhIOWJ0Tm5iZkJqRmVHVkNTTXB6SGJaM3c0Nlc1TlB4MDZjRkUtZkxfVzhYeDV5M1VfVVhkaUlDSDlXMkU4MjhjSFFJSjRCNEFtdE10TmZRZUJWOHJHY0dKZWsxRThzOTAzLVg0dHF0LTVvSUhZaDFydnFlbkY4dWstdjk3?oc=5",
+      "age_h": 8.1,
+      "when": "2026-12-15T18:02:28+00:00"
+    },
+    {
+      "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
+      "age_h": 14.3,
+      "when": "2026-12-15T11:48:09+00:00"
+    },
+    {
+      "title": "Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHV5UFlsRGp5czlBN21XYmdPWDJjVTRVNXhpU29lMEZKbldjaFBJNTA3R1poZmJpQlo2dlhYaWpzb2lJdzhTa3JNNmtPeS1MX0c1UEU0Q3hfSm5vWllRSTVHUXJkRTY3aXRSNE9xSWR5STJoNnI0bWE1SG5hWmFWR2VsUm9vVWJYTFJzRk9kTzZuemtMNVhwTU1QbF9lVEtuR2hKR0I4TQ?oc=5",
       "age_h": 9.7,
-      "when": "2026-12-14T16:10:12+00:00"
+      "when": "2026-12-15T16:24:50+00:00"
     },
     {
-      "title": "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMGdiMG0yUWtJY1FUdV9DeXZnbjBTbUg1NjdfbHJuUWUyNkJZY1MxdGUzSE5HNTJkamJpTDBEN3h2NFRuMHhtQ2VmNkktR0V0WnlMMTRuN2pHWGlPOWhnMk9ZMktlMDRDMTBLZmR1Qklvb0ctTURjZXA1VGpld0VEN3VnaWp0MEU4RTA5NUNjZG5yTkI2NmZzZ0dxeG9uYktMcVpuN21ZcENXTC1JZWljMFh5LVpEYl9uckQ4OVRRc09JOXMxakJQcVlNQQ?oc=5",
-      "age_h": 22.2,
-      "when": "2026-12-14T03:43:49+00:00"
+      "title": "U.S. CPI and PPI both turned negative on a monthly basis! The PPI recorded its first decline in five months, prompting growing calls from Morgan Stanley to \"buy the dip.\" - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWdfdEpQY0Y5YVVLUHRTZ1E0cWhCQURrTW5lNFJLdEZ0cjZ6TzlhSFlCaVc1X25aaGdMQ0NIMXFfQldXTGg0R1dWTW5BV1RneUxYeDZlTi1ya0h0dS1aS2dCdjlmREtoSW1IekV2RVBjU3cycHU1U3l6TkZEbHEyeHF3UFFFbHNHRm0wZlBneURaSEJCUWlr?oc=5",
+      "age_h": 10.9,
+      "when": "2026-12-15T15:14:36+00:00"
     },
     {
-      "title": "Gold Price Forecast — XAU/USD ($3,691) $3,880 Upside Target on PBOC's 25th Month and 105.76 Dollar Peak - TradingNEWS",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWVVvS1pfYXhTdG9jUDZVdXpqSDVzQVFIT1BYbVRwUUY1R1NzdDJCcEprZ3hrVTJWYm96MjdkbEJMUkxUcW1aaURvRE1fZzVKVkdoWnJxMzRZWDJiWXR5Tm5jWEpBR0J5aXRSdDVRMGtubk5JM3hmVGFCMXRyWlRiMURUTnNDMTJ1RmZiMWpJa0ZNY0RwZ0VMWDlKLU9Ma2t1NnBVbUYzbEctc29JYnlvNkJ6R3d3Z2NYbWFRQjQ2ejk?oc=5",
-      "age_h": 8.6,
-      "when": "2026-12-14T17:19:18+00:00"
-    },
-    {
-      "title": "Canada's annual inflation rate falls sharply to 2.4% in November - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanUxVm83LXFEWXd0QmFlTEVlXzVZMlhHMHpIMjIyRVFhdTFnWVIwdC1DajRXZk5VNkhhSldQb2lpS2k5Q0s2bmkzRkhzVkJoMlZHZXI0U2hlOV9teTlMYXU0UE9aTHhIX0tyMnNEU3l3V2FLQlBZWEF3QWV1Y2wwakVqZ3hPTXc5OEw1UTlOUVJrR2FFRGMxSS11eEUtOGNmOG4tc0lPcmMyQQ?oc=5",
-      "age_h": 12.1,
-      "when": "2026-12-14T13:48:34+00:00"
+      "title": "British Pound weakens on soft jobs data, traders brace for UK CPI inflation release - FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjQ4clg4dXZuRm1yclZnXzBkMzN4dXdpYUxfam03bXNLa0RSN04xZ3oteFlnYzJwUG1ZNElQWnlwd2ZaSFppS090dG1pR09JODAxbG9mbjg2XzhjWTB4UE1QaTQ3emhqLWpiZG9EWmY5WmotUXZOMV9oaVo5d3JUSVk3ZjNWcVhVNml3T1p4UGxLTDFEalVRbGszQzhRSHdxMXVpWWxHdjFnT0dxdHFQMEpfN0x1b2hvWWZmOU4xUTJ1aGs?oc=5",
+      "age_h": 1.1,
+      "when": "2026-12-16T01:00:42+00:00"
     },
     {
       "title": "Nasdaq 100 forecast: What does today’s CPI mean for US stocks? - FOREX.com",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSndCNUlaQTJfTlJYYVRSOXg1UWM4OEtldmZaSmFJcVR6NXpCWE5DaFoweGxwOTBXbnNxUVI5RDZYNmFmUFFFUDFTb2NMSmNRS21ENmw4QnU1VWNpVndtV2lIQlp0eU5QUzJ5TnUtcXpSWXhkcWZDOUlFOFVwRlptTEQ5VWNSaVhkalZvTVNJV1VQRFlzNkZTQ0o5N0VkVm9hc1RFQ0tBVHdILWs?oc=5",
-      "age_h": 1.9,
-      "when": "2026-12-14T23:57:15+00:00"
-    },
-    {
-      "title": "Bitcoin and Gold Jump on US Inflation Data, But Give It All Back in Minutes - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VcTd0SXhPRjVvX1VlN016WWFZeDFZanJzTlhHcXpmNU4wV1RrYzBUa0ZkNHJ2d1hnWWkzT01FNk1laW8zVzlLd0pHWl9ob1FJY25nYjI2cmx1elVjcXpMUnMzLUNJTVJo?oc=5",
-      "age_h": 14.1,
-      "when": "2026-12-14T11:49:17+00:00"
-    },
-    {
-      "title": "Gold holds up as Fed hikes and US core inflation rises - Canadian Mining Report",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWpfc2VKT3BuSVctRHduV1dlLVJlMlI3c3NiSXhneFR6NHlzLU94dmJhY2RKMjcxLU1jTGppMUh3eGk0ZnhudzRLZHNtOThJdFF4QjE4bWpSLUtLLTItVkNwbFozbC05Q1RVMDBXVk1qSkwwb0Q4ZVBtMVNIMGxBZTBqRlZRY3pOWUpfS3RzSktreEk?oc=5",
-      "age_h": 5.4,
-      "when": "2026-12-14T20:27:16+00:00"
-    },
-    {
-      "title": "Canada Inflation Decelerates to 2.4% as Gasoline Prices Fall - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObVdFYldOREptTy1iRkdDaHlleHZoNW9hbWd5YkFDX0VTNmlPSE1NY1VKXzZfQ282MjBURXhOZkRkWGdKdGVWQlR6cEIyeHlTWUFBSUtGZzI4QjQ1SlVtLVRkeDV6UnZjZVRkRE10RlNvUWdOTHk0Ym8tRW5uamM4ZW9iR2JWd3dsOWtQVWpTNk9idWFUbWcxMlJ5WVFBb2lRYXNxdHNvaHBHLWFiNGlr?oc=5",
-      "age_h": 10.6,
-      "when": "2026-12-14T15:17:21+00:00"
+      "age_h": 0.9,
+      "when": "2026-12-16T01:13:51+00:00"
     },
     {
       "title": "Labor Market Weakness? Not So Fast - The Heritage Foundation",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTXFNcVEwTnJZRE01NnNTUFpwN2Vud2VnUnpVRHhLMi1PbjIya3QtYlUyekppeU9WQXkxNnBfM3NfQWlDVWEyOVJFdXNRZHhwbjBkUms2Y2NIcVlfdXlPdVp4WHdRLV93TnZDeGpPbVg0UlI4ejlWVDg2dDE1NVNJSVZobnVGaEh4MGFsZ200NVEyRlE?oc=5",
-      "age_h": 8.8,
-      "when": "2026-12-14T17:03:56+00:00"
+      "age_h": 17.8,
+      "when": "2026-12-15T08:23:45+00:00"
     },
     {
-      "title": "The Compass Report: Job numbers, tax revenue still up in state’s top regions - Talk Business & Politics",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUpmR3hiLTluTUhFN0wwdU5rME1oY04xSmpONzFDTDJ2cEJ0X3I2aU5vUTJ1cGhRbmxjVndkOEplbnNOVGdsZXdpSXN5a0NzRU4xMG04dWJiV1Zwa1NTUjZ2QklQWE8wODJxcmxnalR3VlJSTTNlbWFMaVcwVHpKZGxkbDVQeGxURVpNSlFCWFpYbzRieVo1TU92RC1sSFlXZ3BGMm5KVWl0Um8?oc=5",
-      "age_h": 4.3,
-      "when": "2026-12-14T21:32:20+00:00"
+      "title": "Will gold rebound near 1200 - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT0tISjgzMEpmYlE4YkZaSU5hTlV3UTM3b0lDV25nUWg1SWxqZG16X0U1SjJiYkxSdlhPQlFTVFJLSmdJWkFGVHJFbUJPZ2lRcHhYQUUzQXAzaU9VNVozRFRac1dyRmpsOXlWc2FuOU9vS3duX2tPNHFRcw?oc=5",
+      "age_h": 9.2,
+      "when": "2026-12-15T16:59:06+00:00"
     },
     {
-      "title": "U.S. Hospitality Payrolls Fell by 26,300 Jobs in November - Vinetur",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWE5JSVVyMjhjQW41dGp1cEJ2SjV0ampHbFhJaDBYU2NPZEk1N3pXTE1DWW9vLUQ1SElOTWJjVXNzZ0lxNmdLS1hGOUxndEhHSW9nN0tPNkZKYllCUzRQNmhZakJpSjhRVldEZkkzbERBOHdfa05lb0MwbDlxV2VRTHhzWGJQQjBMQ3JoeTA3UE9WbC13Z0xPVldvSWFDR1V3TE1F0gGoAUFVX3lxTE5XQXhyLXRIZUgzT2JuQTFhMWZGY0ZyMWl2NktnYTdrVzAta2J4c2VkN09xcHFiUzZ2akJtSHl2X3lPWWd1WllBX3NGU2ZNclRSRWc3NUtEenZaejQ4bjdTOHhscG41cURaekM0bm5LNkEtX2JMcWk2WEszWlJVTDZUVFJZOE45VWFrMmlKMlJVMEVNaGdFRl9XR04tRHI4T29LelhwM3JfQg?oc=5",
-      "age_h": 3.8,
-      "when": "2026-12-14T22:04:43+00:00"
+      "title": "U.S. Third-Quarter GDP Surges to 4.3%, Yet Nearly 80% of Americans Give the Economy a Poor Rating - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZlpPY1p2QzRxdTNOWFVBTlo2aFllYWNNUFdySVFqLThYM1pRazVrOEpFNm9mNHhmRFZZTTNrMVFXcy1TQVRlVlZPSkNwVmszWnhHRlc5ODhkNGlVdjJBWEN4QmpkZ3c3cll2UjFzaXBfZmJ5R2c?oc=5",
+      "age_h": 11.1,
+      "when": "2026-12-15T15:05:00+00:00"
     },
     {
-      "title": "AI Doubts Sent Nasdaq Futures Sliding Before November Jobs Data - Finimize",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkRLTkZ4U3Y0TUh1eEVpYV9FTW9lNmttNkZ0U0JtV2tSeXF5V2FzUHN3MG5Yc2J3U3VfTVZWUzBWcW5DSVpiY2RoTmNhb1FnTHZlQlFvb1QzeWlSY3FRaHU0NFdxa3FJQlpJQkZlaWZmdmUtYjEycnRmLU1GS1JTZ3EzeFp4bzBZQ0E1T2U1ak9Na05RTEdN?oc=5",
-      "age_h": 8.5,
-      "when": "2026-12-14T17:25:51+00:00"
+      "title": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+      "age_h": 14.3,
+      "when": "2026-12-15T11:50:41+00:00"
     },
     {
-      "title": "PPI data and Fed speakers headline Tuesday’s U.S. economic calendar By Investing.com - Investing.com South Africa",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmpVOVAtdVdvZk9FQ1ZSOFRybmRiVmtraVc2Mng2U3F6ZlBfenV2eDYyYXdaYzlmWnl5Z3NJY0xHOElYMDd0UUFRdEN3WHYwUTEzSG05eE1KMGtyTUpHY3E1ejhyY3RhLTlyeFA3aDU2S3pvVDQtMEI3aVJkUGFBTFVIb01aaklGVWN4UWVOMUZtc25SYjAyU3pBVkNOVDRTLUlhOW1EYk9HWDlhT09kSmRZUWR4LVVlNnRWN0pHZnJxQ2M?oc=5",
-      "age_h": 5.7,
-      "when": "2026-12-14T20:09:38+00:00"
+      "title": "Dutch Bros received 780,000 job applications in a year. What's attracting younger workers? - KING5.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT2VORmhoNVJkaWRLR2duVWJXQll3eE5VbHc0ZTE0ZFZJdkR1cU1ObU9uT2I5M3Z3U2FGWXZjOUYydWl3TEdnVmlqdDFQTEZOQWtsbW81eWdWZ3JsODFYWUNPdFFOY0VzR2NrU3NKTmNqNjYwOG1kak9oWnJkdlpKa1MyeGRtbDdQNkoyRUVGOFNQSEZXaTRNR1V1SFA3bUp5bldsbDJvR1VHRGx1UkdrXzZLTzJUc3NFYWZoRl9qYnhqR3F2?oc=5",
+      "age_h": 6.8,
+      "when": "2026-12-15T19:21:00+00:00"
     },
     {
-      "title": "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80% - Coinpaper",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWVdiWDBnSEkxVXQyS2xnOHdXeXBTeUdxLXJGN2ZZakhPWEphOEdvYVpfR3JMVDgzdnJFY1hDUXlLVDBYMjVMRHRUODdFa3MyOXpIODFVeC12UkoxWUhORTgxdmM3TWxXdGhjRERsOVJiMU5TMVh1ZUN5TWZ5YTZ2RjVaTllIOW9FQTUwR3NtcTdoR3g3SnFPZXRyendOR0hwT2lod1NYdVlLODg?oc=5",
-      "age_h": 3.8,
-      "when": "2026-12-14T22:06:11+00:00"
+      "title": "US Dollar Forecast: DXY Seven-Week Rally Faces Make-or-Break Resistance - FOREX.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQajVzemlqZVBxYVVtRko0SEMwLTBNb05mVUVXR2VwTEFwZXE4Ul9xVjQxX21YOWZSSXpmVlhYeUtMRmFOWjZmcDJxU3NhY2RmanRDYmJjNjNGQ2xpNllGQnd2bG56LUVzWEJVbXpFUkExTUlTOFJrRnM5VU9JSjZLT3lNTXpvWVpfUFpRRTlodDRraEh6RjBCbGdlYTZaZmNBSnVfLXFkZjljRlpXazdMTzNNRGtxd2ZLbjdGY1hUTFcxT2FWMjl3?oc=5",
+      "age_h": 3.0,
+      "when": "2026-12-15T23:11:14+00:00"
     },
     {
-      "title": "US Dollar Price Forecast: DXY Holds 105.45 as EUR/USD Waits on ECB, GBP/USD Tests 1.2896 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0ZVcXRBSjNxYkE4MHg2cjE1NEMxenE3Y21LSVpkZnR5RHkzMlRueDNYcGR2MXRlbk9KNDdyT0hER25rVHIzN1hCa19BdVNzRTdGaDZaNWlqUnk0RUZqV2c5WmJ6NF9nM0RtdWpMOWI1aTM0LXF6ZEpITGE1d1RGaVh1TXJMZ3J4RUVranAydHRfVHduUW9BclN0ZzVWdw?oc=5",
-      "age_h": 18.9,
-      "when": "2026-12-14T07:01:00+00:00"
+      "title": "US Dollar Index Price Forecast: Hits fresh 21-month highs near 106.00 amid bullish bias - FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRDFTNnFCdWN2Mkw5Q0g4VXI1ZHZlUnVrZ2FNVFhGUGI5YmpzNHktNmNhZlVPZmxSUkhRVlJMQno0QXM5YjdpTDFMM0lqemU5ZkR2RlJPaFo5emtMTWViTjhhOEFfZG5rNmEyOU1xZ09vRHR0Qll4TTFmS1g0OE5NWWpucEI4SzF5dm1nMk5CcTlSTzhSN3pOeHBicVBiRHVMdnAwLWhpeDRvNjFuaWUtVUNMX1dBNkFfWmc5T0NkcVF3Tl9Ea05Z?oc=5",
+      "age_h": 18.0,
+      "when": "2026-12-15T08:06:21+00:00"
     },
     {
-      "title": "US Dollar Index (DXY) sits near March 2025 high, around 105.50 amid Fed bets, Iran risks - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDFPa1pqeE4zWTVGWUJ4cDFjak5FOWNCREFydUVpMnk2VzNYNWo5bUxHdnVWY0JOd1V1eWJUcnZuN1VXZVdHR2VWOWxLQWRPUGk1RFMxV0tBbDg3RGNBNXRjWmIxTTBkcWw5RGR4d0xMcURFblh6eHgtb0JGQWw5YS1MOXRBS0JXNUdKbU5aNzcyTWtxRmNDQWhVMTR2cHNRUHBEanRkUjFzT0VDTlF1SW9IMENxTXhuOU9JeHczQkZpMHJo?oc=5",
-      "age_h": 22.8,
-      "when": "2026-12-14T03:06:31+00:00"
+      "title": "The US dollar's big comeback shows American exceptionalism is alive, but stocks might pay the price - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVMzOW5tOVJXZGR5SE9mTi15Z0F5dUROZ3N4NjdJcGpNS0NlblBCWXpRUHpzSnNZXzczRGFwR3pSWXhUQmhCOE1mTDhOSVNqQUdaemY4OWRzbmZUREVqOXlQZnBzV2dKaHZSM21tMEtnLXplNUZ3dUxzZ0RuLWVQZlFRbXp2OGFDeWs5djJHc0dWM3NGVHVGek5Sak1vUzVhVzF1dGJMbnJpUG1UUTR5WUZR?oc=5",
+      "age_h": 15.3,
+      "when": "2026-12-15T10:50:00+00:00"
     },
     {
-      "title": "US Dollar Index Climbs to 105.9, a 21-Month High, as Europe, Japan and UK Central Banks Set to Raise Rates This Week - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwS3Rpcl9kLTdoR2NfRGhNNWpUT2VuWVlzUTc1QVM5SVlSakdhc005MTF4U0dsMEo0dVlSd0VwckVtZ0lQeU1Fcm9WNDY3a1NKOW0waDRVY2V1OTBFVVJjZDBpcGo2ZU9EcnVfekJBRVBMNHdKNXc?oc=5",
-      "age_h": 2.5,
-      "when": "2026-12-14T23:25:00+00:00"
+      "title": "US Dollar Price Forecast: DXY Holds 105.84 at 1-Year High as EUR/USD, GBP/USD Slide - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTmdjMWRDMWlMaHhRbVQ2RE5vRUdJX0FfWHVDVDl4Vy05SDBLWTNqTkZXN19CcjJiS056WkJ3X1FONVFfUG9ZOGptUVVDNDBtb2djRS1VcEVGeFhtanQwemQ4NTAxdG84dENIbXlKbkg2SUE2d2ptd3p5SHVYYkxZV2U0NnV1aHVBRFlfU0ZSS0g0ZGZjbzNtXzZMVVBGdw?oc=5",
+      "age_h": 19.4,
+      "when": "2026-12-15T06:45:00+00:00"
     },
     {
-      "title": "Dollar Breakout Above 106? These ETFs Could Benefit From a Hawkish Fed and a Stronger Greenback in 2027 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPX1ZrdGZIZmtXRGZ4SmlJR1k1ZXNEVGpZemNONFFxRVhUZnR2TGl1ZDhXRUtZZEtRMWs2Ty1jaF9kcGY3WkFVbGRIVUN4UkJjdlJnNm9QR3lnc2wzMF93N3ZPV29kM3JYNmlrS18wem03OHZsaGg0UTFFUFd5RFJFV3I0dXpSZGI1bVd4d3g4alJRQ01MU0lOOV9TaHg0S25XekpGNzVGQzN6cDR3LWs3Z0Y1a19GTEIyN00wUHdMOC03RzA4cTVWa3NZLUljT2JsWENUY3pnQ3pwbkp2dE5wTDl4aXBybkJReTBFckdPaTZKYzA?oc=5",
-      "age_h": 9.3,
-      "when": "2026-12-14T16:35:25+00:00"
+      "title": "The rise of the chip-dollar - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYl9HSnBhV2xFRnljVTRaVDl5eHF2ODhVMVl3eU10LVRrMkxxMFVWbk9qdHZDRXZBY1E1bGtodUdldHBGeFVMcy1wZldvVDF3bkxkWGUyWU9XYWNFVm5nYzRRdzhqWXBRRHp4ejBrTG5kMUJvQldxSUhOanllN1ZTLWp4T2E?oc=5",
+      "age_h": 19.6,
+      "when": "2026-12-15T06:30:07+00:00"
     },
     {
-      "title": "Rethinking Safe Havens in a Market with Few Certainties - Chief Investment Officer",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMHpVUVlDOFd0dGtBTTU5RWJES1cyMUZuWktHU0d2ZTFfemZoSFMydFUxWVNOUHJGZWc0dnFpdVlkdG1rODVfN0RLeURvcGo4Rk04TTJHNGoxbXl3MGRMZWdubllRTVNVRFR2TTE5Y3o5MnhXNkJhY1JjY2F4emMyZXlYT2doaGFTTmc1Wg?oc=5",
-      "age_h": 9.3,
-      "when": "2026-12-14T16:35:09+00:00"
+      "title": "Is gold still a safe haven? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXNpVWlBZnpGc0FUNWVZeXZUclZzRWh0SGREX1hVQmVxNi11YUc1QUo3bGxkZjlBbGVQQ25DQlZ5SGR3SjhZcGRRbkpIUDBiNmttNm1YZWpHUnBNS0xDXzZHc2J6Zm5GSFhuekprc1Fja3pRZGRYaTNOVGtDSml1bVZVOVpXRURndk9famlHSk4wZjNFcXNPZjJqNlhWVUd0SEs1WGdnUElqWFFncUwtNFR3?oc=5",
+      "age_h": 8.4,
+      "when": "2026-12-15T17:43:51+00:00"
     },
     {
-      "title": "How central banks are diversifying reserve portfolios - Invesco",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORE1KOWU5dUlTZTRfS1l6R3UwemxYNDZ1c0V1T0ZjbDF5eTh3cTlWbnBLeGtXa3AyZnBfSlZkSXNTd3Z1ZDlIZEFCQk5fRzBIZHBhR1dfWVpYeDRfaWlmZGtqQ3pneVVpVmlvclA0SFZCTGxfZzVrZnNKcjQzcUMtWFJYOVlvMTJTUmd1OUlaSWVUbFFVTjZOWjc1eWtxRklROURITVdSVVpDN2M5VHd6Wmlwd2lpRXcyYmttSC16ZklHOFU?oc=5",
-      "age_h": 21.3,
-      "when": "2026-12-14T04:37:33+00:00"
+      "title": "Gold rebounds after a volatile year as central banks continue to accumulate reserves - Avangard Gold analysis - Business Review",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdGtnMTE5cXlIcWNlX1V0dHdqcEFjQlNGdnhTOXp2bS1SU3Z3UXh6QnNWXzhZTnVFdF9CZy1heDdYZDhJZUxvQWl1QTRSWGVhQlMtY0YxcktlSUxsN2dqb1Q2RlBGSW04R05naTZvVFpxR3E0cXpSWWQtZWs2MlJjYmlnRWRocWFDeThtN3otbFJsNmRUUXUxTmNYS05fRkQ5RXlDWXBSS2liZ3ExV2paNmJ5RkZOYXpETjBWQ0d4ODh2c0JXUTBwUWpQeVIwcDE5XzJaUEs5OEtoZnBpaFM5RDdRQnZvdWpn?oc=5",
+      "age_h": 10.2,
+      "when": "2026-12-15T15:56:00+00:00"
     },
     {
-      "title": "Why the Gold Price, Bitcoin and U.S. Stocks Are Falling Together - StoneX",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1Y2M2pyWHV0Q28zR2pISE9BZ0JEOXNpVlYwelNjMXBVRkJDMVpBdm9MNmg3NUNXd0p5a1BQendlb2NhNFJTQkpUR0Z1Ul8wRXlaRXdMSVpRYlk2Uy1idjdWRElFVzRBVEtkZzdBUFNDdG9NX3BHNllCcl9URDdhOTJETTRWR3pseEN4QTFsQ1JQWXhtUDQ5QW5JbExuR1E?oc=5",
+      "title": "Gold Has Pulled Back From Its 2026 Highs. Is Now a Good Time to Add It to Your IRA? - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DUjJkNW5DWDdmcjZQeVFBUThkaXl5T1o1UWF3Z293RXZ2REU0WUltdzd6M0tXOXh2cTduc0tMUmc3dk4wbTRRQTN4aVM1WFpYQnRfVVVwelFranZrTkEtWDNXdGIwUk1xZ0hjdEIxMHdsREhwdHc?oc=5",
+      "age_h": 5.0,
+      "when": "2026-12-15T21:07:00+00:00"
+    },
+    {
+      "title": "USD and bonds strong: But four reasons why Gold is rising – Santa Claus rally this year? [Video] - FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRHcwWjVwRHlYOTlXT1ZNZTdqc0w0c3dhd2FmTmdRaDRlY3phSHlWSmlyMHhuY0lHc1dkeFZiel9QLVBFUzViMHplcXo3VUotZG51ekl5U1BJQnhjZ1dOS1RfbVdncTZBTFVrTjRNOGtMNm1DaGc2a2RWenVmSGl5SXhVdFZBb0ZzSkFiQ2c1TzBrbXY1b2dDYjBQM1FrNVdSNWppME9kX04xT2JLNnZnUWh0aDFuV1RJN0JvaHpKeURzYkpBaHNUUDBzTGd0NjJpa0RZ?oc=5",
+      "age_h": 15.9,
+      "when": "2026-12-15T10:12:16+00:00"
+    },
+    {
+      "title": "3 Gold Mining Stocks That Turn Gold Production Into Passive Income - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkprNHNzYWt6X1k2NTBZQVJMckE4TnB3eDN5dXJ1dExfcGJGNmpGbEh4c0FwSks0UnhueWw5c3dWbGVnZkZfdF81Mm5lb0paNk12UnVEVlVuRFBJTzF3Xy1Oa3FtR1RPWm1qN1NTUUNtN3RldDd6Q05NQk9GVWxwaU9CTzZHT0x3Zkh0SC1hSFNNYTZpTUVhUnp1WVNvdnlFWmNkYzN6SjZta21vNDhv?oc=5",
       "age_h": 13.9,
-      "when": "2026-12-14T11:59:00+00:00"
-    },
-    {
-      "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ0QwTXAtVlZjYVoxenVON1pVT2VEcUZ3Rl9ZWm5JWEd0SVg4T2Z1eUVmTUlib2ZpZXVhcGNBWTZQMHRRUkFTSmtoSGRkYk5sZHlXRW5yZFVCT0lrNUNzTHEwa2hyTGg1QS1lTVRXalA5MFhLdTZJeFl1WTY4dzZXQ3M5YjR3Uk9VVXVHNXY4VlVpR055Yld3QWN6cVd4djNxVnUxbmlPbi1TRnBWa204dXJEZl9jdw?oc=5",
-      "age_h": 11.3,
-      "when": "2026-12-14T14:33:00+00:00"
-    },
-    {
-      "title": "Gold seems vulnerable below $3,700 as USD sits near 21-month top on Fed bets, Iran risks - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQW1OMjVFaGZIdllsNkZnd0EzZndqVWROYlFCbGlEV0dsN2FaMWhYRVVyc1VmZnVaVmkyUDV3YXNZZUlZdmpScGtwX0htSkt5OW9jOU1ZRnBIaFBUTDYwYnpTSmdqWk5zSVdXLU4wR283OVZPVzhjSzlIb29iMWlyYmhlTnJ3UjdxQ1JzMDJNcnZIWm1MODQxbnBUdTlydzl2WGFqSXpLWHNiOFdvU2FEN1ZIQ3dCbWQ4MUpEWWV1VFdudw?oc=5",
-      "age_h": 17.1,
-      "when": "2026-12-14T08:47:36+00:00"
+      "when": "2026-12-15T12:17:00+00:00"
     }
   ],
-  "errors": [
-    "美联储: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
