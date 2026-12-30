@@ -1,224 +1,223 @@
 {
-  "fetched_at": "2026-12-30T13:51:40+00:00",
+  "fetched_at": "2026-12-30T15:54:28+00:00",
   "high_impact_events": [
-    "美国CPI",
     "欧央行",
     "英央行",
+    "美国CPI",
     "澳联储",
-    "联储/FOMC",
-    "非农就业"
+    "联储/FOMC"
   ],
   "blackout_recommended": true,
   "items": [
     {
-      "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn - Forex.com",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJJTEJIMEpwdXRDQzBoSFdUNFVJTXJzbndpeEQ5ZDZsYjZ3YldCdnVxWUFMYVpEVlZqakxKcFdkSzdzVm9EclVVbzRKdlkyOGY5UjhMclBsMk5INVJwZ2MyQ3poRUw2Nk5zS2RvaTYwcnVCZE15N2Nxb3hWUlB0UzRKNlNCN0NIRkNqN3c3QVRFRUdSVDVQUU9IZTd6ZXZqSXZuSWF3OEFiUjQ1THdMaTBSb2VlNWhJNVE?oc=5",
-      "age_h": 5.0,
-      "when": "2026-12-30T08:50:27+00:00"
+      "title": "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYlNNLS1UREtadUMzRmhSVS0zamx0MG1vMXI2SlBLVUVJUXRfbjJxc19YTzdaNHQxQTBYdGxDMU5NZUlDSkJDOEpGeV9GREljRXBJSjg0d2ZVcmpBZWhNanhmdU91WWZPSGg3QmI1WDZjNkEzLUxzUGtYcmdyTmdIc3N5eHVsRWRvYUJvdmNUcWc2Y3RHdVNqRDV2UXA2SVRON2ZEQ29NcjFSRkFFYXAtZFh3Smd2MTVSd0pmOWJCOE4?oc=5",
+      "age_h": 5.2,
+      "when": "2026-12-30T10:45:19+00:00"
     },
     {
       "title": "DXY: US Dollar Nears 107 as Greenback Heads for Fresh Multi-Month High - TradingView",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMGpmVllXbUVTcDZQNFBIM0hwLVczZ2JLRTV2ZWtRTkJVTGFsd2VkbWhIN3EyU05hdmdYbFZMNGlDTEpCcVNaeUctb0p4TE1NVmFtTUdQZkdFdTBCTDRoQ09LZ01PZVI1ZEJIb291NEppSGlhc25TVmUyY05ZamxBMDA1Rk9XaUUwUTlNeGtIUnRpUEdtMVk0dmxEdmU5TWJZc2hyMzlocnVyeU12R1YwcVpSaVA2VHE4aXMzMzdROUJEdEI2OFAyZlRINA?oc=5",
-      "age_h": 6.9,
+      "age_h": 8.9,
       "when": "2026-12-30T06:59:00+00:00"
     },
     {
       "title": "US Dollar Price Forecast: DXY Presses 106.84 Before Fed Minutes; EUR/USD, GBP/USD Slide - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdmVWNlFIMjZtdkxYdGFFY2xBT3NJbnpKT3VHTE9OZEZnekszMkZoRjdwMFFHZ3JhQkhtWGdCOE1VMi1TY1FYNFh5NnhDWVAwR1NjVkVjcDJSaXpYaVRYS1ZUbWdGaXpMVUR2UDFaWkR4MG9qamJWTUZfd2cxMk85dWlHc2t1MUczOFZUX2FORzRVejBMTTBZeDdxNV9NVUl6Y1hoZDJJYjU1RFRDenpNNzBmdW5WSTZTaENSN1BOMHJGX2NuWURuTFlSaDdCaFJa?oc=5",
-      "age_h": 7.0,
+      "age_h": 9.0,
       "when": "2026-12-30T06:51:52+00:00"
+    },
+    {
+      "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJJTEJIMEpwdXRDQzBoSFdUNFVJTXJzbndpeEQ5ZDZsYjZ3YldCdnVxWUFMYVpEVlZqakxKcFdkSzdzVm9EclVVbzRKdlkyOGY5UjhMclBsMk5INVJwZ2MyQ3poRUw2Nk5zS2RvaTYwcnVCZE15N2Nxb3hWUlB0UzRKNlNCN0NIRkNqN3c3QVRFRUdSVDVQUU9IZTd6ZXZqSXZuSWF3OEFiUjQ1THdMaTBSb2VlNWhJNVE?oc=5",
+      "age_h": 7.1,
+      "when": "2026-12-30T08:50:27+00:00"
     },
     {
       "title": "US Dollar Softens as Fed Minutes Take Centre Stage - Forex Factory",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZU41SUZaY25LcWwzMF83MmVFU1ZyMVJoV01wNy1fVXN3dUpCZTBCbExSYS0xNndqTF8wMVdoTUx0R0EzWEZ0Vml4dnU1Y2F6Sm5Qc09fbFRuOHRYcDhFWkE4dlpNdkV5M1BZTXRQVWdQeXg0ZkhOTTZaVDItYWlxdVFGamRaNDJIU3FJcXNrVdIBlAFBVV95cUxOeWdDRzVMSHkwcmxHT1E1WjhtZ0Ewb3ZyTDJySWxhWXB2czVkS0ltREhyZ09jeDdVZ2RCQ3lqckI5QnNaZFE0UEhFRFJwVk1VQzBGWkVlSmpvSkV1eVlyYlhCWkVDWWZhSmNVZjdTQUNiU0ZvZl9SU294ckZPUE1vWFhOMWZ5aW1RZTUyOFkxYzRlSk51?oc=5",
-      "age_h": 4.8,
+      "age_h": 6.8,
       "when": "2026-12-30T09:05:00+00:00"
     },
     {
-      "title": "Forex Today: Euro and Pound hit fresh 2026 lows ahead of Fed minutes - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMV8zdzJ2aXBEMjh0UGUwQ0YwNWU4SW9YZVZfWkJPY3NLZUlGa1FfbDRLOThVTV9nWVRWQWlsUDVFdzJiSDZxZmZFTHgxRzRXSlBMcV9VN294V1dFVzJzbURWOFBLQ2lBTFoxRlZEd0hnOFBCUmRRZVoybjRoM2dVWm93c2g2c0d6V2hEaHBtQV9OWlF2STlyOU5TNkFScUhacVpJVjNJRklacG5XMTdV?oc=5",
-      "age_h": 17.2,
-      "when": "2026-12-29T20:40:25+00:00"
+      "title": "ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFE5SWo4Z0o3TUdySTl0OFhYeDV6SlRabERfWGZGM09ndTV2eS1sek1yUEVUTjJjeGxFbENtUkFJZFpHVzE4UHRnWnRndVNxMWVwd1dyLUVhOTZkSnRkLXNFNUNzU3B1cy1jLTk3eW5kV2ZWd2tXa1FfTnMyUVNhOVdyNWJjWnB6UWlOUQ?oc=5",
+      "age_h": 3.8,
+      "when": "2026-12-30T12:08:00+00:00"
     },
     {
       "title": "Power shift on Capitol Hill next year provides insulation around Fed independence - Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdHBlU3pOZWNWeGhtaVJQdWdIYW5tY0l1QzBlMDhtV1AwWXpPZVNDMlVUZzIySFNfUmgwZEp3dUlzZzJqaExQdVlJbXRfRkRfVzlPOFkxVXpSTEs0Q2lXNXduYWtJblBzZ2M1MlR4S2J1UERzQkFqUU5XanI2Uy1VVmZ4VmgxeExPbkdQdEgzTDZ6VDBzOVlRcTJMVC1sUHRuYkVKelpRMFFBNGo1enFiNzVoNGMzUldTUVZzRFhXeXY2MEh3S3FBNzdB?oc=5",
-      "age_h": 2.9,
+      "age_h": 4.9,
       "when": "2026-12-30T11:00:00+00:00"
     },
     {
       "title": "How Interest Rates and Currency Moves Can Influence Bitcoin's Price - The News Leader | Staunton, VA",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM3FIOHpObE04MkY4b2VKV0xRbkF1OWZMdGllaXhPQXZLSk1hekFZbFljNkVDVC02bm82WXViamhkMEhCZ3pHRDh6V1BZaXAzeGVtU1F2ZjVOeUxUNklGV1U4aUJ3WjlFMFRwTEVwSElVaFVSTk11bXA2cjhqVDlHU0xOc1VrTVlzcGtOaThKUVZENFlYbXVCc09qekdmS0ZPMTQ2R2ZKamV4UUtadkhBTHBXeHN0X2lYQzdNWmtZT1RfVE8wT2lRQWtBZ0VkcTNiT2lhODNuLVFoWTBlVlFUbmJ0NmpFdw?oc=5",
-      "age_h": 16.6,
+      "age_h": 18.7,
       "when": "2026-12-29T21:15:00+00:00"
     },
     {
       "title": "Fed wins war of independence, but criticisms persists - Kuwait Times",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS1NKTGFBNDNOVFMwcUdqa2tBVE9qVWFQcXpxR2VmcTM5M1FCMzhvR2tWRXhKTXpCajB3SlBGQUlIOWFWZEZnSmRsOUQ4R2pwUGpNRVEtMzhsQnp3anF4MlpBUzQ1TFZEZi1tLWxVMml6eldhczZrT21sSGJoc0hlSThFdU1Hbkc1Wkg1aEszU1FHS3RrOHR2RFRydDF6QkhYS2fSAaYBQVVfeXFMTXA5OFVNR29NdTYweWlmZkdmb3JSckNncVQ4Zmh5aEZXRU9PSEx5dURmNGxrMFVoWWNHb3FzemhkTEhrX25CZWtLLVdYRXFSUFE5aDk3Rml0eEZZWDJ4WHVHZWtUSDY3ay1PYzZZRmhYMFdWZGtSWHQwbkgyTVR4VDhaRld1QWV0cGpNNE16a2lXRHFOZDNWel95ZUljWmhGUzA4a21sQQ?oc=5",
-      "age_h": 20.6,
+      "age_h": 22.6,
       "when": "2026-12-29T17:16:13+00:00"
     },
     {
       "title": "Gold and silver: from record frenzy to plunge - finews.com",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLUE2MGw4c2VDRmozWG90TFgwQ3g3Yl96OGJrdVFoWDA5ck15OVBpWTRPbTM4WkZBT0ZVaVBHSHphd3dHSnFlazFFVEZRYlZHaGRmN3BRR0dBaFljSEhQNlJkaTV4Wmx4Wi1FMXVYTk5kMlJLeTEtVzV2bkxJWW15N05QX285WVdxdFh0NXJrZHk2S0IxTEFYTFNuTXZjU3dxT0Jjd0J0VFY2RGlZQlBsOWkxU01qdzZLM1Z4WXltdTdhQ2hBQlE?oc=5",
-      "age_h": 8.7,
+      "age_h": 10.7,
       "when": "2026-12-30T05:12:33+00:00"
     },
     {
-      "title": "Trump calls Federal Reserve nation’s ‘biggest and most dangerous enemy’ - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeDR0NXFyLU91aExhVjd5cHNqMTNDUExkaHY4NnhPWnl0Y0poV0ZJaDVSVVlKbm1zNUQ5R0pmZHBhZk93REZGaGZSVEtGay1YektBZjB1dTYyTDZDSkZPZERfRWxiNGdUdlZuUk5MVkxlQkU1MTZoSlhpbVdCdmNtQ0ZERC1yQVUxZVJFTGM1cW5tcWhvazBaRDlaRVVpWEJFQ2x5Y3UzYzJvQ1luYWtNS0ZsdVBJRGlSNGxvY1Rwam5vSmRnZF9zcDlR?oc=5",
-      "age_h": 21.7,
-      "when": "2026-12-29T16:09:15+00:00"
+      "title": "Euro extends losses as markets expect more rate hikes from Fed than ECB - FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOGlrNXgtemZCZkk2bGRuTExUU2lHUUliaUFRVURoRU9QaEZmODc5cXdmWWRJd1kyU0VJN0Q4djFSOG9pZjBqa0s0UGJnY0lnZ3g3RkJ3c2c5NVV5UV81ZHl0djBBZ3hWQkJLMDRsbWNRSlFrS3U0QnhCVG1fbWEzVDYtSzlOdjktcHhzVkQ5WjBnNndhNXR6cllfSzNwUnMybGpkakNqZHNzdlRLLUM2WV9rZDk?oc=5",
+      "age_h": 1.7,
+      "when": "2026-12-30T14:10:02+00:00"
     },
     {
       "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZHFmWVhIU2ZvTnRDMnh3eFpKWnpiUHhGNXdYdGM3eEIzRGRZQ2dERDFqcHZkcHBIXzZ4TC00MHF5T21ydFd4NkszZWhFd3RaTlFiSmFWRHo4Y1VKWEExdm90STFlWTBhRldGVUYxd2ZJRWZNbEdTTUxsQ3JSMC1UTURaZVB2WnQydEVoUTlJOFdLSW90aDN3SHdmMmRtRjVaUHVmb094N2FpcFR1Rzl5aS1TQV8?oc=5",
-      "age_h": 10.9,
+      "age_h": 12.9,
       "when": "2026-12-30T02:58:18+00:00"
     },
     {
-      "title": "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWpvTGhMZk1GdEVWMmtCcW1WT1ZFZ2ppb1lXRWFjRlFsbGd6MWwwSVg0NUliekJWTVp0emtFOUx6RW5WRnhYVGdINWRDeFRLUko4YThsc0Fad3p4OHFfaDFBOWtabVplbnN2TklTVC1aRHBWWWRhNVZHamZ6eWFqc3ppZkJ5eXU0M1l4UkFwNmI2a3ROZ1cycVRxTDBEdE1mM0s3Y1llWWlISjhKdGxDbEhJUQ?oc=5",
-      "age_h": 1.1,
-      "when": "2026-12-30T12:44:08+00:00"
-    },
-    {
       "title": "ECB official quits early, warns of inflation missteps and looming risks - The Brussels Times",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaVc2TzVtc01ZeWRLMDlmelBjMzZrY0lfX3dfQVpSSEYxZXYxTGc4dDVKcWk5aTVjdndiX2JsNGlXUVRUUjljOWVacEZocm43WWRZay1JdTktb05zeHVVQmR2NnM1N3ZHZldoMHZqMlVQU1JlZVJVWTM3X2VwRGQyMWotTVV0TmpQOHVsb0p5MDE4XzJDY2p5dWliSUItZUFHOXl3Ykc1eWhTU3Bidzh5UXJ2dmNzU2diVlZJ?oc=5",
-      "age_h": 3.9,
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQXzhPcWhoLXc3X1gxaXRJX0NPTEtmdHM1TXBRdElVOHJtRWxXRktGbXRNWktKNTlYTXplNHo1dWhHXzY4Q182OEk3c3Y0R0llSXRxWVZqa1FSM1psSGlSRTZUT09vcnZXaThkblluaGtkeWpjNkJfWG9PVXMzSGhXYUlPUE81ZEhFM25fRnhzSGh1blVZZVhJQ2R6OG9aTUFZZ2tTTVpCU3BfcHc1?oc=5",
+      "age_h": 6.0,
       "when": "2026-12-30T09:54:59+00:00"
     },
     {
       "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSHY5UnVlYWtNOW9zNFJ2bjNCWU5NSGR3LUVoSGZOOXN6QWFhVjNvcmt0ZDZES3NiTTA2OGp4TkZwTW9LMUVib0s5RFR1eWhxN201S1k1X3NDbEtUblZueTJLRmdqZ25lYk9wVDBxSmI4Y25vOFFlSEluTjllZVZZeUJTX0RUV2ZLenVkNk1Hc3pkdkV6R3lUTDZsbkhYR0hxRDJKcV9Vdy12azM3cUZnLVZ1b1ZOSE5ZZWUyTU9R?oc=5",
-      "age_h": 9.8,
+      "age_h": 11.9,
       "when": "2026-12-30T04:03:14+00:00"
     },
     {
-      "title": "Euro struggles against Canadian Dollar as ECB tightening peaks, French fiscal risks mount - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdkRwNFV3VkpISDl3TlYwQnhDN0MtWE9HODFyLXdjU3JYNThvbXFsYkROZ3pNaTFqTVBGQjFDcGt0emk4NE5lV3hJQmJkRm00bG84X0xkaTFDTlB3WWJBQy0yMUt2NzR5eF9nTjQ5VlVWRDFaVXM5ZU81MS1XYWlIUXRldU5oRTRVU1FOU3lhTkRZb3BQeFItRVFvTDJkUXJqM3M2bS1faUhNeGxGT0JELURvR1o0WXlRa0pSSGRzZ1Y3VVJlR25ReHBmSQ?oc=5",
-      "age_h": 4.4,
-      "when": "2026-12-30T09:25:30+00:00"
+      "title": "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test - FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWpvTGhMZk1GdEVWMmtCcW1WT1ZFZ2ppb1lXRWFjRlFsbGd6MWwwSVg0NUliekJWTVp0emtFOUx6RW5WRnhYVGdINWRDeFRLUko4YThsc0Fad3p4OHFfaDFBOWtabVplbnN2TklTVC1aRHBWWWRhNVZHamZ6eWFqc3ppZkJ5eXU0M1l4UkFwNmI2a3ROZ1cycVRxTDBEdE1mM0s3Y1llWWlISjhKdGxDbEhJUQ?oc=5",
+      "age_h": 3.2,
+      "when": "2026-12-30T12:44:08+00:00"
     },
     {
-      "title": "British Pound declines toward worst year since 2022 despite BoE hike signals - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazNPQzk1dUlFWVdzV3BPU1VOVzZ4ck9fOHRQMTFmcWpYOVNqWDlwaE1ySUdjV0toY1B1WEtkRFZ0cnZuZ3NMLThCOXZEeno0MVMtaWFsdm5EeW1xa3hLNV9GbnpBTDNUa3pON0pGSTNmZzhieHpOV1BNRFI4NDZjNFpJRWpySF9LTjBnRnE4SmRRR2dkT2owV0I2TWluUkJGN0NwdlBmSFJjU2o4VkkyTjk5TUVmS0ZQSGZV?oc=5",
-      "age_h": 4.7,
-      "when": "2026-12-30T09:11:43+00:00"
+      "title": "British Pound tests 2026 lows as Dollar hits fresh highs - FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT3ZtbVZ4OTZxQ0xzUFo2cmNlcWxlbTVzOUVucHJMejJ3aUJPbzdyZC1mdk1zYVVRT3VMb282emtib1hkc3BQSEtZU2lsOGdaQWNGSDM2RnZ3YXVyNE84UF9pY1lFaGF6WFY2WFFHYUVhVXVrZWFERk41b1lZTHExMmpUM3U3UEkwZDBJcEljaHIzN0FuTjRrdGdTS1MwTHhQ?oc=5",
+      "age_h": 0.7,
+      "when": "2026-12-30T15:12:10+00:00"
     },
     {
       "title": "Official exchange rates on selected date | Bank of Russia - Центральный Банк России",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YcldQcEpOMEd0OGVlTzFTZnlKM2lYZ1JxQ2FvLUVUMDI2WnQ0bnk2SzlEV01pb2RKNW40WVJTTzNUTTdDeFJmSDFJN3pnZE5tS3QtakRR?oc=5",
-      "age_h": 3.8,
-      "when": "2026-12-30T10:03:23+00:00"
+      "age_h": 4.2,
+      "when": "2026-12-30T11:40:05+00:00"
     },
     {
       "title": "Sterling Slips as Dollar Firms Ahead of Fed Meeting Minutes - Global Banking & Finance Review",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONVpyZnVUc3lHRjdsWl9XVnZHM1FwYTlVbm1pbVRxWXEtNmtBZVk0WUlMQ21WWnBNQ3B3bE1zYzgtMmJTWktlQUsweW1yTldtaDItQ2NNaldUVWNJVDhUWXlkNHNESXZHdm1kOVJqOThHMmNvTEdZVVd4WUs5RjhONEtIT3FVTG93bUk1eGZFRQ?oc=5",
-      "age_h": 2.3,
+      "age_h": 4.4,
       "when": "2026-12-30T11:30:46+00:00"
     },
     {
       "title": "USD/JPY Eyes Resistance, GBP/USD Eyes Support - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGFmaWZrSU1yclhiS0hxbWFEWmZYaE1VV0tsYl9aWjhTOU5PM1dLMWZNTGhaeFhBdUt2VUFoRHdwMW5kR3F6N3ZLeFJ1RkRKNDVYSmhfdW1mbVNDM0RwRHMwd1dMWVdxNDdmcXhWTndKRm5lTW5OWnBJTHpMeGYxVXNUMUtmOG9NVlRWVWhhNU5PcjhnNEE?oc=5",
-      "age_h": 3.7,
+      "age_h": 5.7,
       "when": "2026-12-30T10:11:15+00:00"
     },
     {
       "title": "Pound Heads For Worst Year Against Dollar Since 2022 - Finimize",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM196VTE5N0ZBalhCcnRYbF9hY1hHdk9GbnhjOXI1R1llblBCXzdVUmJmVC1FMkJHblpLQ0hFRFkydC1PU0xWdENOTTBSWFp0ODd0SXhtQ0xmOWw0RTlEcmJrV1lIR045SlN1ZzBRMVh4SXhpME43YXdhMDdlaUIwdmNraG9IX3k1?oc=5",
-      "age_h": 2.3,
+      "age_h": 4.4,
       "when": "2026-12-30T11:32:40+00:00"
     },
     {
       "title": "Australian Dollar declines below 0.6500 ahead of Fed Minutes - FXStreet",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmxocHk1YXhpcDU5emJRc2tpQzdGT1FLa2RZRE93YTlCVDdSWnJjZURjblVJN25BTV9Pc1djNTdNSUQ3bmpHcFl3dWs1N2dvYi0xTG1HMEUxaF9Ed1BZSjNlN0VWV3N3UVVRT2ZZTDdYWkdxb3c0cl9xcjFiejNUc0FDWi1qLUN2Q3dySVM3Skh0REJLakduU1NUVEo0dVB1ekZiMA?oc=5",
-      "age_h": 12.2,
+      "age_h": 14.2,
       "when": "2026-12-30T01:41:33+00:00"
     },
     {
       "title": "Australian Dollar: HSBC Warns on \"Stagflationary Scenario\" - Pound Sterling Live",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0ZreHREbDJFTkZjakxNd0ZVZXhaaTFCVnUtZEpTSjh5OTUwN2hEd1dlLUFNUnJleE1JdHhlb3dCRkd2aGE2dnFwYS00TVRmMWpxLWR2REtsVFdDQkxieUVNc0lxMHdzZUVfMEVLcEVoTnpKcG9PWk5JTXBSZGJoOGdmX1lMSnM0ZFZNRzlFVmxOckhnRUhURzA2OWR6WUtNb0dPaXpIaTNyRXFPUVpXYzNxVVd6UTJHaXZ3?oc=5",
-      "age_h": 2.9,
+      "age_h": 4.9,
       "when": "2026-12-30T10:58:20+00:00"
     },
     {
       "title": "Why Did the RBA Keep Interest Rates Unchanged? - Kalkine",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTDZPRlFxOWZmaGtvVTliYm1Tdm9BQ0hBMEo3UkwxWkZQZ2FwM2xPbWdVNUtQRExUNC1wVVE5aU93NGROeDRWQTZISVFpSHpfNWJqanphV1k3bkhMTU5PWHF4b1o2UTlhRUxPcHdneFdUQkk1eEpJdTcyd1RZUUo2ZDFCbTEwRGxFNVlWZnVGdDY?oc=5",
-      "age_h": 12.9,
+      "age_h": 14.9,
       "when": "2026-12-30T00:58:00+00:00"
     },
     {
       "title": "AUD/USD Price Forecast: Momentum improves but broader downtrend remains intact - FXStreet",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWW5sVnFwbGJkS0F0dkQteVJMUWduX1AxRkdJVmN1cUpWR1h3UUVxUEtjRzFrTUNTWlBGcHBQU2N0cWluRllVSjJJbzVzTGo4eXVudkd1YW9UMlIyVXRHcWFGcXI1T0dVb3pQdFpIUTdTTDItVXF6WnRwRmJmNk8xc1I3VUN6SW1MRmZ3cmRJcDB1a0RuNEZhX2FLaDJaeHpic3RtR2lGdV82V3plUVJkeFNPWTRSX2wzYmpBbg?oc=5",
-      "age_h": 21.9,
+      "age_h": 24.0,
       "when": "2026-12-29T15:56:49+00:00"
     },
     {
-      "title": "AUD/USD Forecast & Predictions for 2026, 2027, 2028–2030, 2040 and Beyond - LiteFinance",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbFhZQng5dTVFQUlYVktKM01TMjA3RVZtbmMwMGxjZGRDOUVObHhJX0lYOXFLNmk5bTNLQy1Ja01MR21VdDYzV0JSaUw0bXN2U18xYmJYRmU0TjlkTk5JcHd2YWNlV3RSbVgxdGIwbW1ZQWdsOThrSmpMbzdMdWJnRzhR?oc=5",
-      "age_h": 5.7,
-      "when": "2026-12-30T08:08:46+00:00"
+      "title": "RBA RDP 2026-08 Finds Disaster Risk Can Lower Neutral Rates - JournalArta",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWk1BVnc4dmhuQS1ZNEdfS1NieE9WOXBEOThMdndlVnVOcFVYQ3gzNXpKT1BzbE8xTUo2NS1fY2xJT0lSaGl2bXdhcWZBRlp4RW52c09SRHhrSFJycTRma2dwcmczWl8tdm1qcWEzUUtZNzZTMmtzV1FiUlIzUWhhc0c2bGEzc2JIMWFWTllFQmMtbHNtSWEw?oc=5",
+      "age_h": 14.6,
+      "when": "2026-12-30T01:17:00+00:00"
     },
     {
       "title": "EURUSD, Gold Forecast: FOMC Was Priced In, US CPI Is Next - www.stonex.com",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0djTWRUenVFOEhyZDNfTjYyZVNWanllLTN6eGdIdll4TmRnTkZKamVSVk5scEhIa0prSTZnTDdtUk9HSlpiQlZ3MGEzeG4tWGZPc01FaExORFpVX2lHY3IxalY0RWR3bVBucXJJMEpyM0Jta2VqWGFqdWtkVVlaN1daakVrWng0VjgzbkJQU1RoeUQ5RWZXY3BONVZjOUZLeHRKUQ?oc=5",
-      "age_h": 4.0,
+      "age_h": 6.0,
       "when": "2026-12-30T09:53:52+00:00"
+    },
+    {
+      "title": "ICE Futures May Soon Be Used to Bet on Jobs, Inflation Data - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOGl0WHltN2pZbHZRUFJENlFYX2FhM1BnQ2YzYjV0cHlEcE9HNzNsb0JVUF9NOG0wSEZPSXFoWW1YXzdwcEM3bEswbUtud1U0eDhGSjBPMEZkdlNzalJ0UVhsVnVCMElCS3lmMmxtNnl5a3RxVkI2UFNpakNqMjgyaXBUc3ZxRGl3OGxkNV9RTHEtc2pQZ1ZxNTM0WW5Ka0NrSVVpSmlUTlJPMGpVeWRyX1p2U2NFTks2MlNqbmJSVFBFQjRh?oc=5",
+      "age_h": 1.6,
+      "when": "2026-12-30T14:16:54+00:00"
     },
     {
       "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJJTEJIMEpwdXRDQzBoSFdUNFVJTXJzbndpeEQ5ZDZsYjZ3YldCdnVxWUFMYVpEVlZqakxKcFdkSzdzVm9EclVVbzRKdlkyOGY5UjhMclBsMk5INVJwZ2MyQ3poRUw2Nk5zS2RvaTYwcnVCZE15N2Nxb3hWUlB0UzRKNlNCN0NIRkNqN3c3QVRFRUdSVDVQUU9IZTd6ZXZqSXZuSWF3OEFiUjQ1THdMaTBSb2VlNWhJNVE?oc=5",
-      "age_h": 5.0,
+      "age_h": 7.1,
       "when": "2026-12-30T08:50:27+00:00"
     },
     {
       "title": "What 5 key indicators reveal about the US economy heading into 2027 - The Hill",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVQWFySnppS2wtYjVWVE9EQmJVOWNTdVJ4dVo1NUczdHoxbVJmVmlraDltYlk1QXlsdllxNmV5VzhWYWU5Uy04M2FDbU9QSmR6Z0pFUE92TjFYdlFTd0V5c0t1S0syb1hYdlFjVW5WRFAxa0l5T2lfNEVGVdIBe0FVX3lxTFBVQWFySnppS2wtYjVWVE9EQmJVOWNTdVJ4dVo1NUczdHoxbVJmVmlraDltYlk1QXlsdllxNmV5VzhWYWU5Uy04M2FDbU9QSmR6Z0pFUE92TjFYdlFTd0V5c0t1S0syb1hYdlFjVW5WRFAxa0l5T2lfNEVGVQ?oc=5",
-      "age_h": 2.9,
+      "age_h": 4.9,
       "when": "2026-12-30T11:00:00+00:00"
     },
     {
       "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5",
-      "age_h": 7.8,
+      "age_h": 9.9,
       "when": "2026-12-30T06:02:45+00:00"
     },
     {
-      "title": "The First US CPI Report of 2027 Covers December 2026 - StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QSEdfTUlITHEzNkgtT0hGdmxxajRXUE9UYTctSGw1NFFtQjJpT2JLc2RmNWRGb01heVFaQ2VWTXE0UzdFZmVrOXlob2pUTzB3cjVIRS1LcmFLRXJCLXRDYVA4dlM2WTkyVnc?oc=5",
-      "age_h": 17.8,
-      "when": "2026-12-29T20:06:15+00:00"
+      "title": "ICE Futures May Soon Be Used to Bet on Jobs, Inflation Data - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOGl0WHltN2pZbHZRUFJENlFYX2FhM1BnQ2YzYjV0cHlEcE9HNzNsb0JVUF9NOG0wSEZPSXFoWW1YXzdwcEM3bEswbUtud1U0eDhGSjBPMEZkdlNzalJ0UVhsVnVCMElCS3lmMmxtNnl5a3RxVkI2UFNpakNqMjgyaXBUc3ZxRGl3OGxkNV9RTHEtc2pQZ1ZxNTM0WW5Ka0NrSVVpSmlUTlJPMGpVeWRyX1p2U2NFTks2MlNqbmJSVFBFQjRh?oc=5",
+      "age_h": 1.6,
+      "when": "2026-12-30T14:16:54+00:00"
     },
     {
-      "title": "US Economy 2026: GDP Up 4.3%, Hardship Hits Record 42% - Hoodline",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUmk2c05xWGZrTFhMWm11M2lHWWhvZVZpT1JCWnpUdUhlTzFoU0JBOHQtLUQ0MEdFWFpPbHJ4SzZGWnV3WThua3B4N3lQS3pLYTFqMU9FQkRfY0NnMDlQVmFGNDNmOFkzY2NfRFdyTXdNRjBmbXBYWDNaenBaUWNZZU9sLThqRlJydDBHQjA3R1dWS09Tanhr?oc=5",
-      "age_h": 18.2,
-      "when": "2026-12-29T19:39:12+00:00"
+      "title": "ICE Plans Futures on US Jobs and Inflation Reports - The Defiant",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRVVvcThGZFpPNHFnTnhHbmpES3ZxQ3hfS21ZVVp6aFluT1BsYXZ2aU5wTXNxZk9pXzdabGY0c3ZiYjRxX1dQQ2w2Q3NldGdBZWZlbU1YVUVrckFOcmpBM1ZRd3dKVWw4RkxseU5HRjBfY1FBN1ZLRFNnU1AycVBmQmsyVnh2Ql82anNuWFZQMjlFbk9ZeTRHVHg1bWwtRjZKY2c?oc=5",
+      "age_h": 14.8,
+      "when": "2026-12-30T01:09:23+00:00"
     },
     {
-      "title": "Ringgit up against greenback on weaker US payrolls data - The Sun Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02cXNqNVNPd091ZEdnRTJDVDlmRHFyTTFnLVctT21QVkxaeUdLTGVBdHRXWlFZRFEwS0Mwa2FsX3pkdmpRNGJ4MjBTand3Qk9RdW55MHRhUXdvc24yT0VBME5TLVV2TnkyTG1IdUIyZ0F5elFGSUhkMnctZVBITEE?oc=5",
-      "age_h": 15.1,
-      "when": "2026-12-29T22:44:02+00:00"
+      "title": "ICE to Launch Macro Economic Futures on US Jobs, Inflation - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUm1MSG81VGFtaHc1Vk45S1VmV2p3ZUx6bnFQSEkzU1h6cmhMTHUtejJEaEo2aEFMUXh6ZzU3ZHBpRHJaY2lodFU5b2tJWWRpWHdRQkJ4cEZCNE43UUhyNTg3ekdzX3hWcl9zU1B2NW5LaXBjVWh2bDk3Mi1vSTlmNGF0SzVtWERSc1loaUhPRGtGdWZDZWV5LWpjVEM?oc=5",
+      "age_h": 0.7,
+      "when": "2026-12-30T15:10:47+00:00"
     },
     {
-      "title": "Goldilocks Economy: Balancing Growth, Inflation and Market Returns - EBC Financial Group",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcHE3NThlU1dhQ1k1dzBsdDNnY2lTNGFoRW9EMFRmS2lnZ3B2Z0FKb0w0OXZpaGdKbmJHdzNzX09NdE1zZ0JRX2JsckRyTlUtX1ZGRzdFVk5OLXFFVGFYQnNZdldiMllCWHNBTTItU3JZdUlJLS1GOS1Ga3dkbHB2T1hR?oc=5",
-      "age_h": 7.4,
-      "when": "2026-12-30T06:30:00+00:00"
+      "title": "Intercontinental Exchange plans futures on U.S. jobs and inflation data to rival Kalshi - Quartz",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkN1pidk13M1VuVWdaYU5vbDI3SUdJV2U2bnJTTmlnOUQ0RXZDdUJaeE5henA4SmloUkZWOWZmLUVHeE1WVXVoRWVGSnpvVkh6YlRJR2VNN0dzZVBlalc1ZlZiTU1SdUJCWXVNRA?oc=5",
+      "age_h": 0.6,
+      "when": "2026-12-30T15:16:54+00:00"
     },
     {
-      "title": "US Dollar Index Eases to 106.75 Ahead of Fed Minutes - Markets.com",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4M2dJOEM1bjdiRElaa0s5dFV2dGw4dWdxQUpnczFsaHFDSW5ua2JzcHhHbnMySk5KcEpfc3AtT3E3S203LW1SX25WbTUzU2lVQjdrZms0enlvNXhQeXJzODhGVGZiOUtXMERwY2gtZnROVDlQ?oc=5",
-      "age_h": 21.8,
-      "when": "2026-12-29T16:02:00+00:00"
-    },
-    {
-      "title": "Growth in High-Paying, AI-Related Jobs Is in a Slow Decline - MishTalk",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY252d0VaWUtuNDFMRkpXbVI1SEd3U241QkI0NVJ6RVA1UkZNa09kX0tLbk5IeWN0QzZ1ejh2OGRHZWRkN1RuNHQtVVY1ckFnSnhjQ2ZENnAxWHhIVkhSZnFFT3phZ3hGdXpNSURjX05meHFxV3ZWeHZCTUJ6dWJYaE5CekhDam00VWdXOTRPeWxHUG9B?oc=5",
-      "age_h": 13.0,
-      "when": "2026-12-30T00:52:53+00:00"
+      "title": "US fashion spending up 43% in a decade, retailers lose 19% of jobs - FashionUnited",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGFaWXNSN3o0WE45VkxMeUtteXdLdVlqZkN0RFZmZUdsREtzQzNyZzVUc2RzVHZSSk5SbTUxaTVUMmhsTWV4SFcwdGpwU2dRWDd3dkw2eDcxSHdCY1VhQ1BuSFpnTF9CUW9UYWFPdDg0M2NndXRLX2pOcFh2Uy1qVlZEbVY1Z0Rma2hjQl8xVzFiclFBV0N6NFc0ekxaWmJRbWF4TWlzM0NVRkduUU9GQ2cyYmtQYjJB?oc=5",
+      "age_h": 1.9,
+      "when": "2026-12-30T14:03:27+00:00"
     }
   ],
   "errors": []
