@@ -1,9 +1,10 @@
 {
-  "fetched_at": "2027-01-01T22:37:21+00:00",
+  "fetched_at": "2027-01-02T03:12:41+00:00",
   "high_impact_events": [
     "欧央行",
     "英央行",
     "澳联储",
+    "零售销售",
     "美国CPI",
     "非农就业"
   ],
@@ -12,199 +13,199 @@
     {
       "title": "US Dollar Forecast: Are the US Strikes on Cuba a Non-Event? - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcDl2MWFaV1NGZHBvUTVrX2t1VF9xd1N4ZGpKaGI0NlBqcEp0YUxPUGE1bjN3NURCeEM4VkU2VXQ3dnFCUDNxdHRIbXVPVkh4X0hTSWo5TEk3b2tZVVhaYkhnZl9tNER5d3JNQ1djalE5ZFZFc08yS2dpRmpUOXltT3R3VDNueWxvdzRwSG9oVHJJdmVrQWhpbElkcmRscEZ3cGlDUGNYaw?oc=5",
-      "age_h": 2.1,
+      "age_h": 6.7,
       "when": "2027-01-01T20:31:09+00:00"
     },
     {
       "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12 - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMkFuNXhtNFpnZDFoYXM3V09RaHczVXpFRmJfUU1NY3hSN2kzYVJwVmRTZjFMWVBXdXVabF9OUjZ0RXd2SzdYWWt5cC1INW8yVzNSS25wS3FzYTgzUFdYTFM1OHJHMUVnSEdHS1BRYm1zTjJYVTU1VF92OUI5Znk4M2lfbXNHNDkyUUF5Um9ud3NXZFZLdjZxeXJBdWNjeENlRVlWWjFYRW9jTU43Zm9QNkNNem9oamhTemxNM2dXZXJSdmplMmRTTHZpbW1tdk5O?oc=5",
-      "age_h": 13.6,
+      "age_h": 18.2,
       "when": "2027-01-01T09:01:52+00:00"
     },
     {
       "title": "US Dollar Mocks Bearish Seasonality, Though Resistance Looms - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNREM2WlpkZnlYOThpLXRGM3JkdHV5TUt1TDMtdFQ5NEI0T3Q1Xy01cExxQ2FrYVhrX0hWYXNHN1dvT1BEczFnWWZJclo1SDUwRDM5bjlZblJUalFSNlE3b1hBNkhnd2VKYzU2c1h1YnVUTVdPcXJuelBzNlBNcHFqZXNiZUMtdUFfRWRoMjdXZ0EzR2YtMVdvV1NlTm1pNGZpZmMzWDNhRXFaQQ?oc=5",
-      "age_h": 12.0,
+      "age_h": 16.6,
       "when": "2027-01-01T10:38:01+00:00"
     },
     {
       "title": "2021 was good to the USD, but how ‘long’ can that trend last? - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQXVMZGt0ZWNaUXV6a3JuYWdRM0ZTX09STFY5SHVXVnd4YVR3aUU3SmtwZURSTGlfM2E1Q2RGTkhYdEF1VmdoLWZFamZTZ3FQMm1mR0s0bE1ucEhzT09WcHhrcURaTVp4NTNpRHVoSHZOQ2hGbVR2TjF1TWl3T0JOWXN6Z05WbzJVR1V1aHpQVTQtUDl0QkN4T2YzSkdOSUJXZ1hv?oc=5",
-      "age_h": 12.6,
+      "age_h": 17.2,
       "when": "2027-01-01T09:58:51+00:00"
     },
     {
       "title": "The US Dollar Picked Its Worst Month for a 21-Month High - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1dWaWp0eE9SM3ZRWHNoT2I3am1RV0M4bW1pRTlTamlWblFJaVpyOGxmMXhkOHl0amdmLUNINmJhRk5nLW04UDVKZTNiQXJvQkVtMEFIQzRDVVNaTTRhdC1mWEdJNF82dFZfcjNITGc2bGtmN2k2U090ZmRjczBUZnJZZFQ1SXdtWjRPanpsVTNLVW5vd2JoWUhJckhzWkM3NmNqUVB3?oc=5",
-      "age_h": 11.6,
+      "age_h": 16.2,
       "when": "2027-01-01T11:02:26+00:00"
     },
     {
       "title": "2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5",
-      "age_h": 9.0,
+      "age_h": 13.6,
       "when": "2027-01-01T13:36:38+00:00"
     },
     {
       "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war - Toledo Blade",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ2RoYVducjEwSElnUVlBUjVESnVVcFFrZFQ1dWx0RUF6aDcyci1kYzNNOE9seHA5VC10R0NaZzdLeW1MaGZpNnV2YnV6clhUQk11UWVWekJxb2Q5bzlycGc3VWpoVFBOVTFWb0ZjMWltRmZzN2V5TjlmbWdvUDBLLWFFNmNMSjRvbElDN1BSLUQ3bS05WmZnWG5ac1M1UmdycDh4TEVYWjJxbFlQTGd0ZVM3LXpaNnVsMHI3YUJDR1BTZmRDbGJuMWxHWTN4XzFLajhpRlZZQUZ4ZFBUbkR0QUx3?oc=5",
-      "age_h": 11.0,
+      "age_h": 15.6,
       "when": "2027-01-01T11:35:44+00:00"
     },
     {
       "title": "JP Morgan maintains Overweight on SailPoint, lifts price target to $31 - scanx.trade",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkxiMVJLR08wT3Q1ZWhYSmZBZTc0enZaRTFiWTF5UG5GU2tyckxvcEcxZnZEX2lud2pGVnVENDRPM1Yzdkcwb1E5Qk1pMms3LXVWcjk2ak9kRFJ6ZGsxVF9WNUM2Rm1mbWVKSkVGNDZPMk8xMEFFRnR5VmpLY1g0dWVITVhHeWVlRENnVlRvdmRHOUJuUi04Zm83X0lNRjZ4LVJqQTU0OGlIRmdqd292X2NpZEJXOFJTMS13?oc=5",
-      "age_h": 16.8,
+      "age_h": 21.4,
       "when": "2027-01-01T05:51:09+00:00"
+    },
+    {
+      "title": "EUR/USD Analysis: What’s Next for the Euro After the ECB Decision? - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWThMeVVVeVVPUW85UUZpb0tMaVd6UWlMdUFWZ1RSZC1SaC1TXy1OekwzcVdVV2w3VzFYM3lhSjlEQ3lGYmtKaENsR1BOYmZVNXVvcXNrN2phYi0xZEw0WVl3S2ctdlZRbFBsaWhwZnQxQ1RRNEVhQVFsSXJsTGR4UVVpeXlNZ2JWQXZUUzNvMnJ2OW1FeFNoYm9ucFFQODZoSTEyNmVqOXBqcFl1YWlFaw?oc=5",
+      "age_h": 3.3,
+      "when": "2027-01-01T23:54:21+00:00"
+    },
+    {
+      "title": "ECB Hiked Rates. Why Did EURUSD Fall 10% in 2026? [TWC] for OANDA:EURUSD by ARGunaSundar - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1Z4bTl4U3gwbkRnaWVhZkNlRUtkdUZ0Y01RQTd1bko0YklEdlI1QmJfZXMyWXZzT0tmbHRON0xCSFVQYXVEMHZjcnZTa010bGVNSkpiRGZxWG53Tlk5VW9qclE2UlQ1c1ByNnVxc19WZi05amNhMVpYUkdNRm9nbWZDZFdWTFNKR3dDdWNoelgxTkp5azhBOUNtbTE1MEtfLUVn?oc=5",
+      "age_h": 2.8,
+      "when": "2027-01-02T00:26:11+00:00"
     },
     {
       "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSHY5UnVlYWtNOW9zNFJ2bjNCWU5NSGR3LUVoSGZOOXN6QWFhVjNvcmt0ZDZES3NiTTA2OGp4TkZwTW9LMUVib0s5RFR1eWhxN201S1k1X3NDbEtUblZueTJLRmdqZ25lYk9wVDBxSmI4Y25vOFFlSEluTjllZVZZeUJTX0RUV2ZLenVkNk1Hc3pkdkV6R3lUTDZsbkhYR0hxRDJKcV9Vdy12azM3cUZnLVZ1b1ZOSE5ZZWUyTU9R?oc=5",
-      "age_h": 1.9,
+      "age_h": 6.5,
       "when": "2027-01-01T20:43:32+00:00"
     },
     {
-      "title": "Lagarde Enters 2027 With Inflation Still Far From ECB’s 2% Goal - Bloomberg",
+      "title": "Lagarde Enters 2027 With Inflation Still Far From ECB’s 2% Goal - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWS1uX3dSM2RtMVowdkxaYVVNRGttV2ttUTNkcmtDbVFDMEp3VnRzTlkzeFpkWW16YVdFVVB3T1k2aVBlRlBLOXV2MmhfT2dON1E2ckFGVTlnMVlBUHQ1MlNBc1BIVzFreFViWGV6WnpFTFkwVGVWZlZTaTRZNEM0VTZIVFJBa25xRi11MTdmV3Q5NnNSR281Q1BwdWhwVjJ6M0kzaXhRNA?oc=5",
-      "age_h": 16.6,
+      "age_h": 21.2,
       "when": "2027-01-01T06:00:00+00:00"
     },
     {
       "title": "Lagarde Exit Leaves ECB Inflation Puzzle - Briefs Finance",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGJ0VGRFR1ZEOWpMamdRQjBYTTZNcmFEOGNKeTQxVHNhVjBnOHVCQTlYN1d0a1BVaHN4NlBUOEhwYzhzYnpHNk44U2JzcmJDdUd2WXlsSVB2aXVONGZmRkJXX2ZWX29pLWZBWWdFcHNFcXA3eW1YN1pRX1JnRkwwMEduWEYzVGNDUHprMC03a3ZrUQ?oc=5",
-      "age_h": 2.5,
+      "age_h": 7.1,
       "when": "2027-01-01T20:09:00+00:00"
-    },
-    {
-      "title": "USD/MXN Analysis: Banxico's Outlook Keeps Peso Under Pressure - www.stonex.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmNMMk5YbkVzMzdhRjgyTkdaeHlna0N2cWhMSjVteHI5enNZdFBBNWVscVU3YkpmQUZ3YTNKNmVXYTJsMzMxdHpQTG93QUNvSHJIclNLWnpZVnZEYlFNR25MV0MxZG1hd2U3aWRiWDF2aVpXd1VMUHpaRW5sRHg5a0NWcmJKMmtKTEVaWTdsbWtqbVJ1X09NOWNRcDhxWW9YdDhCMWh4ak9PZDMy?oc=5",
-      "age_h": 11.0,
-      "when": "2027-01-01T11:35:36+00:00"
-    },
-    {
-      "title": "EUR/USD forecast: weak PMIs undermine euro | ECB Preview - Forex.com",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ012bVZnYldwb3gyc2tSRmlFcWNHMW9BdE5pTDFWWEExWVZHbXdFQXdXYzhsc001cGpPM0k5TnV1TzlUVjBuUGJQd0loTGJVdE5yRXAwWk83RzVrY0RQaUNyMGlfa1NEOFZwZUE5aHV0THJ5cnBIQVBxbjlfcFpWTk1ockIwUGZLQkpucXhmOXd0MmNWbnV6c1EzUTVkM3hZN2c?oc=5",
-      "age_h": 12.5,
-      "when": "2027-01-01T10:04:48+00:00"
     },
     {
       "title": "GBP/USD, Oil Forecast: Two trades to watch - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWJHX3FtVFRSenB5bWs2YTg3ZXQ0VkNiTmpucnFOQlpCeXJBc3NWbWFuZURZajBhRENrYVQwMWlXX2NiRVZyQlNsZS13TEVGLXFBdkNUUjJ0THZ0dWxfTkVPSWlMWlM4U2dZa2tka3FsemU2ZjNOYkdsaFNuTElIVDNud1gwZkhxeHAxdEY0Nzd4ajliVFZ0ZmF3?oc=5",
-      "age_h": 3.1,
+      "age_h": 7.7,
       "when": "2027-01-01T19:29:18+00:00"
     },
     {
       "title": "GBP/USD Price Forecast — GBPUSD (1.2667) 1.2823 Upside Target on 83% BoE Hike Odds and 5.21% Treasury Yield - TradingNEWS",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOHdMend3MjlyNW9XMkUtNU0wQ3h0M09vdXRDVmZFaGJMN2J4LVdaR1hCeUNvTFNFa092ZWV5SEdPNTFqZVRuM0xQdHE4ZFdwblRxUmdjdHplVFlpNFRWaUpBNmRiTVNBcUgyc04xb19FdzI4T2tyMlh1MGdwSHc2Y0stdGdtcVNUWTdXV2t6Wi1iLVFDdkJMLVIySUl3TnBwTFZJSEVLOHBsT2w2SUhjZkM0Nm9tbkRhaVgxZmtEdjAzenZlemc?oc=5",
-      "age_h": 4.5,
+      "age_h": 9.1,
       "when": "2027-01-01T18:08:59+00:00"
-    },
-    {
-      "title": "Official exchange rates on selected date | Bank of Russia - Центральный Банк России",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YcldQcEpOMEd0OGVlTzFTZnlKM2lYZ1JxQ2FvLUVUMDI2WnQ0bnk2SzlEV01pb2RKNW40WVJTTzNUTTdDeFJmSDFJN3pnZE5tS3QtakRR?oc=5",
-      "age_h": 17.2,
-      "when": "2027-01-01T05:27:09+00:00"
     },
     {
       "title": "Stablecoin Regulation: What the UK’s New Rules Mean for Issuers - orfonline.org",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOczl6YTZtVTdLbzlXUXFZblE0T1VldUh4aU5yWFB0WHE2Sk5rR0tyRHQ5TC1haHBsVy10cDhvQU1YblNnMWU5cld3SzZKZ2xLTUtOeEljUUp2N0xGaXUxd0VYU1N2WjRmTmZiMUNNNU81Wm1BWGsyeE83RmgwNDJjR1JYNjVkYTc2SENnVFQxQngxU2NDT0hndjAwam9BR1EzNVVB?oc=5",
-      "age_h": 14.1,
+      "age_h": 18.7,
       "when": "2027-01-01T08:33:31+00:00"
+    },
+    {
+      "title": "Nepal Rastra Bank Sets Foreign Exchange Rates - Ratopati",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbG96RlNaRUcyODVVTE1QYTI0ejVVQ0h5dWUzZm90bDJKU2VVZlF4eTZOMk5hYTk2Z1FGLThtd0xuSjVVU0Rmakt2eC0waFpYWTg5WDdIWDFxWEhNVi1DbFlkV1RiQzloV2dhTVFkVkJKaXh0dWtyU25BT3FBejA5WDFybHRFdGdMMTdOMEVDb0NMSnBuWUI0OW01TS1yVmtaRW9lbFZrbTI1a0h4WmRfSA?oc=5",
+      "age_h": 2.6,
+      "when": "2027-01-02T00:34:26+00:00"
     },
     {
       "title": "GBP/JPY coils up ahead of BOE - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VOVVjaEFjaEZCWFMzTk5FWVBEa0pFWVBmRV9kNm5FZi1PdHhTOHY4UXhjOGZka3RTcGNQZS12MDVMT3h6UGRoa0hIY09kQTF0SV9zTUI3U2Zjd0tNVFJoS2g5bmhQWVROZ1BwTklRWGNpNGRwYWtnVGpRVWs?oc=5",
-      "age_h": 8.3,
+      "age_h": 12.9,
       "when": "2027-01-01T14:17:31+00:00"
     },
     {
-      "title": "‘Not a failure’: RBA braces for recession - News.com.au",
+      "title": "Australia buckles, worst numbers in years - News.com.au",
       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaWRncHcyWmhGakxsUHFkakFnemx3amkzWGx2NTFzay15MEgxU2N0aW1VdkstLWhvT0lnR0hBS05FS0ZDVno5LXB5ZHE2Sm9RYWpPcnN1UFNFSE9WSXhESXJWZlAzU1RhbGhXa1JqSUkyZnB5XzNQNjdkYTFCMlFXS3FwNWV1NnRnb2tPX0RWeFAyTzA5X3BuSkRVZG1vNF9lT2hzQS1IdVVZMFJzWVQxeVg3OWR2R0I1dFZDUHVScm9GVWxNQkFyNk5DZFJBX29LWVZWdnRzdlZjcXFMamJ5RGFudkE1YkFNU3dPT0xmUS1jWFVQTmdnenFsYU9TNEozdWR3TDU2d2g3VUZIcDBuOFgtTEpYQdIBmwJBVV95cUxOMmJqQXI5WThmZ3pWOW9qS1d1U3paRnFFb0ZlRS1NWlR1RlJVTy16QW9KdDUxdEN6aGprQzdETHlSWTd4TGRvak9BNGhIX3lzN0dRd0lGY1R6SXdQZ3V6UkFGeGthcVVHTG9YS2hmVW1rQkhHZkFxN21oRjh2X2RZQmZfeUlBX2lNODlyXzJJaFcwcTJkbUNlWTBLMzhYbkpaZ2JoMy0tdkxGTTlsWGMyVGxpbHVUb2xkMFJUeENuUUFwZ1FvOHZyUldSa1VFZDUxMEdSY0tneGlidXctbVNNWTlHR29BOUUybTduWFBoZllvU3hSNU5peVFnZWZ2ZE1haW5nMUtIdlpNaGlBN19pWmsxX2t0bzhJS3Ew?oc=5",
-      "age_h": 2.0,
+      "age_h": 6.6,
       "when": "2027-01-01T20:37:44+00:00"
     },
     {
-      "title": "The Aussie Is About to Flip: Why I’m Short AUD/NZD to 1.1650 - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHdIWFgtR1Z2cGVPdjdoNXNyRFdlQ0dJM1VGbFZUQmtKaUxnSjh3LTJtLUlHRmJadlBMNXI5QTZBd1EtWERZUzh0VENYNXFVSzhmTHdoUFFOQmxSMU1QQ2JGTl9IQWlvZ3JiWkRueVVmQ2J4eFVlSFB5WGRVX3RlRkRPelZLbVZJeVBaNkliTjliVWZoNU9TS0V3cHd4eUlhLVBYNk1tMUxOaHhkb0E?oc=5",
-      "age_h": 22.1,
-      "when": "2027-01-01T00:34:00+00:00"
+      "title": "2026 was rough for the economy. 2027 Won’t be much better - MacroBusiness",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXpOUGVSSmc1R0FzRFhRVnRBamVvdVBWQ1VSOXV4UnRGWExTN3VqRk9hcTRRWW1NTEtQWGJQamM2TV94NGNLTjJjSHM1aTVYaGZtNkdxZVNPNTFBYUhvSWZ1OEJ2T1Y3ZS00MWRLSWdsck1HcWJuc0c5X0Rmd0tZQW44dUI1SGVhTVNJUWxsNGxTRmpwZmdoUGtWNkpLZw?oc=5",
+      "age_h": 2.8,
+      "when": "2027-01-02T00:24:20+00:00"
     },
     {
-      "title": "Big RBA rates call that Aussies will love - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVdGUklzWURLaFU5azZkV3YxOVBWYmZGTjNsZTNsRXA0bXoxT2tZeDMtZ1VOaGlYRVlxREVJQ0xiNVN4OU9jVkhMRUh3Q1llUUl1cHdvUjBocjdGcUdKOVJMZldHUzZqUmpGVTB3b2I0WlpSRkV2akk1WDFxYlJueDZpSmRNMUhFcXJBTzI1Q3JJcGtvVkZTT29OVEdHN2pWNkpVdEdqZU5EeVlISE9hSGFaOFhCVU9HeFNYcnR2WldJN1FYR0FtNXZfZE1FME1QZmtQcmJtcmZ4b3dRZE1JVWVGRGI0NVdfaHZ5OHJuQTZKV0NsWHc?oc=5",
-      "age_h": 19.4,
-      "when": "2027-01-01T03:12:30+00:00"
+      "title": "Big RBA rates call that Aussies will love - News.com.au",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0w0NW1mRWpfVlF2WllCRE5XWllVbUIwUzYtdHREQ3JYVUpMY2d3b0xId21NMjFIRnpYaEV0VFBSRU53d3NzNXo4aGRqM0E3NHczeUhtanItaUlCc1ZhbHFVeWgxYjVCVlMtdXAxVm9RNURaOU9jdl9ySlA3a0dDdE94WmVKdGEtbm5jVVh4X3lVTW83c0l0bVQ2NGZ6RWFubVhiMndCUXhBWmRKbzdyYmJSV0JlblNteHIybUV4Y0dXY3dFaFpIbEx6eDNjR2pOeG1pQkdEOWpZejNtbXfSAeMBQVVfeXFMUHlsTXNPbHExUFZ0Z09TM3Z2T0FTWVZINTk4cUVBN1ZhcWdhTkNEYkhEVVpkUjBoMFpqZmVnSFZweERNekRJQjNOZkVrUkt6eHMzUWhoa2lCUUt1b2podFhnZzhteGRsSFZxQjZibnZRMmlFZVNmWWNXTTNWdTE5ZzRmMTJXYXBLRFlfZmVmbzM4LV91Ym04WlMwRFM2S0JsalMxc1JFYTB4R3l5UW4zdzNuTGxhcURUZ3g5NUhMbnFQUVBnX1J5NVQ0RTlpaE1TTWVjWHgwekRKUVJBc3VHT3JfVzQ?oc=5",
+      "age_h": 23.5,
+      "when": "2027-01-01T03:41:09+00:00"
     },
     {
-      "title": "Why the RBA desperately needs the government’s help to bring down interest rates in 2027 - Ticker News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS2NwVkNoQTYyNDJkUGZLVXh6SDM0SVpKU0V6MUpjd3cxLUx3NkFiMjJCcndDV1RaT3dzMDI4UEpZMm9HN2k4NTBrMFkyNXk4X3N5VVBwdkpOYzFLZEFCLVREU25hOFlicXBjaVVOUXR2VlRIT1JkdXVXWTV1RDU5STM3a1VJMkJWbElYTXU1bDRLbzdEQzdKbW1SNUFrY3BKckFWcENEaGxqa2N0TEN3?oc=5",
-      "age_h": 23.7,
-      "when": "2026-12-31T22:54:13+00:00"
-    },
-    {
-      "title": "2027 will be a difficult year for households, Reserve Bank governor warns - Port Stephens Examiner",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVB1dE5UaGN5Mk42ZG4tUzRQRGhUS1BQSGJNS3lyemI2cDBVaVRWR2dnOERSQkpCYmtrQWZQTjBkc29RV3VKbFdZTjRjbDg1X2V1UzZNV0UwcFFQMHhjV3VxejRQUXhQNmRIbHlvclp0TWlnc095aWhhakgyRVBRZTZ3X3dxWXo5NWhWWTVzaVB0dXJONmwxdkNpbmQ3R3V3ZFdZak44S0hKUHhRSGc?oc=5",
+      "title": "2027 will be a difficult year for households, Reserve Bank governor warns - Harden Murrumburrah Express",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMmZrV2tfVV9fVkVsdUpLaGZUNGpvQ0xFVzlmQzV3bktTaUpldzV0UFl3Y0J2YTJtTDZ3RWt6R0JidHRMSDhjNEx3WlRPczRFTjJCQmRvOExlelVPeTBmM1NpRjNKZzlNcTFUbGRwS0JtUk11aWhkVnlzWUZ3dHR6eXhKNFdWcHF0UUY1cmM4bHluWms0RVZFRjRtUGV2WFFoamxaQw?oc=5",
       "age_h": 23.9,
-      "when": "2026-12-31T22:41:24+00:00"
+      "when": "2027-01-01T03:16:19+00:00"
+    },
+    {
+      "title": "Australia Faces Recession Fears as Inflation Keeps Rates High - Peradaban.id",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIbWZiVGFubTZXTV9yTWc3dkZkZzJPeGpnTURodTVpc3Zmeklhb2pCcWxnV3VDMi1XZ0xzc1hXaV95TDA1b1pkeGhtOTZkYWJiZWJzNk5LeHRhVG9pTXhCeExzV0VuWGppWG9iT3ZwX1NsOEM0amc?oc=5",
+      "age_h": 18.6,
+      "when": "2027-01-01T08:36:06+00:00"
+    },
+    {
+      "title": "Inflation-Adjusted Retail Sales Expanded Modestly - The Conference Board",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLTU3RHc2Z0ZRaFNVSHZlcmtVOHNNb0RXZWVPaHNMN1lXal9nSkREMnljODQ0VGw2RG9ybDFVcE9oU2N1MWhUT2JKUXoxUlVKSzQwa3l6a3FzM2Nnc2d0S1ZWbEdSZXBCZ2xMMzV0R3UwUl9lX0pEcjhKT2tMRTNNWVU5MFFjTHJFbjJKejRWeG5zV1NJNjFxdVpR?oc=5",
+      "age_h": 15.6,
+      "when": "2027-01-01T11:37:01+00:00"
     },
     {
       "title": "US consumer inflation slows as expected in November, still above target - AFP.com",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZWk9ucTlvbFRjMkF4TzVmREFYY1NxSjNWYl9za2FSQ19fdWp2a3NHbl82ZmJ4WDNtZ1lJYnUyczJuWWw3dkpsMi1hMA?oc=5",
-      "age_h": 18.2,
+      "age_h": 22.7,
       "when": "2027-01-01T04:27:56+00:00"
     },
     {
-      "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - Forex.com",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5",
-      "age_h": 20.7,
-      "when": "2027-01-01T01:55:52+00:00"
+      "title": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ1FzZ0lCeXd4RnFfeDFOMFdQVUIzY2NySm4tT2VKQV9VSjFOLWNlNGswTkJGWTBnQU1TUkV4NHEyYlpmOUtYZEhZWmkzRS1yQ0ZqV1ZZRVRMT2cxbXRoaU94MHNLckV6LUFjMGswTkEtV0Y2TW9NZ1gxa1ZtX2pUSjJPTXBJR0VNTi1kcGNSS0NDd09ibGpYVlhvcG4yTTR4bEhZZUswVzM3QTNnMThfcA?oc=5",
+      "age_h": 13.6,
+      "when": "2027-01-01T13:37:36+00:00"
     },
     {
       "title": "Bitcoin options show little relief in sight after US jobs and inflation reports - CryptoSlate",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNi1EdGJXSHNrOTMzb2lvWU5UU3F6RDltcC10Q2VKYkZxX2gzQjg3ZjFjU19nNG91OVlsTnNITFQwNk04aFNJbE9PM0tRVGhKWXZ6UlM0NGN2azdWNjd4S194bVlPYUF3cy1fblZIZlVXVTlIcnVicjUwdW83ZUI2eDNaQV9FTmtzT3MyX1BzSlkwVGZpYkw2ZGJkVkJRVW5rU2pDczRmaw?oc=5",
-      "age_h": 5.1,
+      "age_h": 9.7,
       "when": "2027-01-01T17:30:03+00:00"
     },
     {
-      "title": "Digital-Asset Market Faces Four Key January Events, Including U.S. CPI and GENIUS Act - bloomingbit",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80NjViQTljeE9yVm12blpCcC1wRFA2ZjdCZTE1ZnFlajJGd0l3OUp2d2lFRDFlY3lPWi1JMHZxUmYxeFlDRzNXRS00ZXdUNEotQUhHaA?oc=5",
-      "age_h": 15.7,
-      "when": "2027-01-01T06:53:26+00:00"
-    },
-    {
-      "title": "Report: Goldman Sees AI’s Inflation Boost Reversing in 2028 - The Defiant",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeEtWQm12Y2oyOUhqNk1pN242R3FtYmdYTjVobHJrcWN3NFNBWjEtN3NDRFRySUk0TWFxazJWMkNOVXEtazZjSWx3dFQ1ZHo3SkIyY0VkZ0Rtbkg1X2NtVWpVZ0ZpaXhWazZHVVg1ZGV0cU1TWUszQ0ZqZkM1MGc5Sk9hOTEwYUhXMENjRWJ0ZGhnR2gtOGF3?oc=5",
-      "age_h": 17.3,
-      "when": "2027-01-01T05:18:47+00:00"
+      "title": "Peru Inflation Exceeds All Forecasts After Surprise Rate Hold - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDNpUEktdU83MnZUNmdrNFBIMmhWVmxjRWFqZkNOWjNLTHdHazY5cngwQjBnUW9vMkhRd083OWZJVkc5VHJmbHlSNDVQTnYxc0pNVXU1NjVpb0JGNkhEOE1Xc01STG1DdXh5NkQ4YWJhQ1FKaDVER3BJWEN6RjNXTDVOaUV3TGVaemIzYlVNZWszdUIyVXdZMmJ0LVpCcHRvUjgwSzFJSFBObWM5YUtPeWtn?oc=5",
+      "age_h": 13.0,
+      "when": "2027-01-01T14:10:18+00:00"
     },
     {
       "title": "US Jobs Report Puts 2027 Stock Market Outlook in Focus - Peradaban.id",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGeUJkbzBtdUtoNUo4WmRrZDZMcW1JOV9nTmxRMTQ4SlRLYi03TkZ6RVc1cFJya0tLbTZlOFZSVzJNSXduSXR4QndJR2U1Mm13WFJSV3VtanpOS0RVcWRVN0p3?oc=5",
-      "age_h": 4.2,
+      "age_h": 8.8,
       "when": "2027-01-01T18:23:00+00:00"
     },
     {
       "title": "US Stocks Face January Test as Jobs Report Shapes Fed Outlook - cwibc.co.id",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iMGkxaGlTZ1hMaVJqN3B5OVViMHBoVjlaSnRBSWcybm5vVG1sVUE0akUzc3R5QWUxU0ZnMnVvV1QwMW9tNnp0QzVfZTdEcUZhQjh5WXpCaFlJbF9PY19SN3JR?oc=5",
-      "age_h": 4.3,
+      "age_h": 8.9,
       "when": "2027-01-01T18:21:00+00:00"
     },
     {
       "title": "US Job Growth Expected to Rebound as Wage Cooling Reinforces Fed’s Inflation Fight - Vocal",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVBaQzlqVnpGMk1YNlduU1RtOVFJNTlXcXJjQl8yYll5aUJQRHUyd3pnQUIzc1ZUbHRkMDNVN0xWQndTNGNnUDFCUzJHWU9uNFlUWkVvUzhOaEp6RzAtVVVkUlpSZVo1cWFES0VLODJ5SVowS01IT1NScEtqSjVjSF91YlNSZ3hzZUEtOTdoTkM1U2RUdGdhU0gtTkJ1QUM2TTJtTjE2MzljVWFvdmc?oc=5",
-      "age_h": 12.5,
+      "age_h": 17.1,
       "when": "2027-01-01T10:09:32+00:00"
     },
     {
       "title": "U.S. stocks face early test from December jobs report - Traders Union",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRlZ5R3J3MDRnOElRTzlTRjdGWklSRk5ueXdRRjlrNHdfTTRmbzRXV25yamt5ckpuaDlUdGt3aXlRRzM5TGRPS2E1ODdCdTV3bjlHR093SG9tRUl3RDV5dkVOOHAyYjRqN0hFUXJ4NjBjYlRfZkMxQURNdktWYVFDU1FVblhKcWZD?oc=5",
-      "age_h": 0.7,
+      "age_h": 5.3,
       "when": "2027-01-01T21:54:49+00:00"
     },
     {
       "title": "Jobs data could provide early 2027 jolt for US stocks - NST Online",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnNEaW85SmRnbEdVMDV6ZWxZcVhCOC1vQ0tKSWoyZGdwbWlkWVY0bnJVZ2pnNFhwVGhzd2tUSGh4MmFzNDJGMjB0c3pGbW5qMUotc1FpUUpZYzM0LXBsanN3S1JYWFFFbHVubHB0YkZfYjFNVHFtSU5CMmdxWjBiRFJzYnpmdVhwOVNwalk3bUxZWlpRa0liUVl3WlQtQ2JIYkE1dkJYLU9GV1HSAbABQVVfeXFMTVdZUVRLOS1kTGpTYzgwd0x4Wk5FY3V3NUdmamwya2ppVi15YzBhWk1RaElEbG9oWHJMelVtUk5tTWIzcThmSjdXZ0hTQkE0QXdYNGJwVXJ1Z2tuNVJ5dE9ad2FvNm1PWXhoV25FS1pGemFBWFh6dExuY1FMb1BkY0hSZm8yZ1BlX3BKaWVnTHJnU1BNYU1TWUNlS3RvbmROVU42SUY5a0tiRDRDbWdzQmY?oc=5",
-      "age_h": 19.2,
+      "age_h": 23.8,
       "when": "2027-01-01T03:25:00+00:00"
     }
   ],
